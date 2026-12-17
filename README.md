@@ -1,4 +1,6 @@
-# BhashaCivic AI — Zero-Shot Multilingual Civic Complaint Routing, Cross-Departmental CC Tagging & Semantic Deduplication for Mumbai (BMC)
+# BhashaCivic AI
+### Zero-Shot Multilingual Civic Complaint Routing, Cross-Departmental CC Tagging & Semantic Deduplication for Mumbai (BMC) — Powered by BharatGen `param2-embedding` (1B)
+
 
 ## 1. Title & Project Overview
 
