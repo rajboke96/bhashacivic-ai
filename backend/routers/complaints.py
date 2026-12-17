@@ -16,23 +16,43 @@ router = APIRouter(prefix="/complaints", tags=["Complaints"])
 
 @router.get("")
 def list_complaints(
-    ward: Optional[str] = Query(default=None),
+    page: int = Query(default=1, ge=1),
+    limit: int = Query(default=10, ge=1, le=100),
     department: Optional[str] = Query(default=None),
+    review_filter: Optional[str] = Query(
+        default=None,
+        pattern="^(NEEDS_REVIEW|PENDING|APPROVED)$",
+    ),
+    ticket_query: Optional[str] = Query(default=None),
+    ward: Optional[str] = Query(default=None),
     status: Optional[str] = Query(default=None),
     needs_review: Optional[bool] = Query(default=None),
     cross_departmental: Optional[bool] = Query(default=None),
     q: Optional[str] = Query(default=None),
-    limit: int = Query(default=100, ge=1, le=500),
 ) -> dict:
     conn = get_connection()
     clauses, params = [], []
 
-    if ward and ward != "ALL":
-        clauses.append("ward = ?")
-        params.append(ward)
     if department and department != "ALL":
         clauses.append("(department = ? OR cc_department = ?)")
         params.extend([department, department])
+    if review_filter == "NEEDS_REVIEW":
+        clauses.append("needs_review = 1")
+    elif review_filter == "PENDING":
+        clauses.append("status = 'Open' AND needs_review = 1")
+    elif review_filter == "APPROVED":
+        clauses.append("UPPER(status) = 'APPROVED'")
+    if ticket_query and ticket_query.strip():
+        query = ticket_query.strip()
+        if query.isdigit():
+            clauses.append("id = ?")
+            params.append(query)
+        else:
+            clauses.append("ticket_code LIKE ? COLLATE NOCASE")
+            params.append(f"%{query}%")
+    if ward and ward != "ALL":
+        clauses.append("ward = ?")
+        params.append(ward)
     if status and status != "ALL":
         clauses.append("status = ?")
         params.append(status)
@@ -47,17 +67,43 @@ def list_complaints(
         params.extend([like_q, like_q, like_q])
 
     where_sql = f"WHERE {' AND '.join(clauses)}" if clauses else ""
-    sql = f"""
+    total = conn.execute(
+        f"SELECT COUNT(*) FROM complaints {where_sql}",
+        params,
+    ).fetchone()[0]
+    offset = (page - 1) * limit
+    rows = conn.execute(
+        f"""
         SELECT * FROM complaints
         {where_sql}
         ORDER BY duplicate_count DESC, id DESC
         LIMIT ?
-    """
-    params.append(limit)
-    rows = conn.execute(sql, params).fetchall()
+        OFFSET ?
+        """,
+        [*params, limit, offset],
+    ).fetchall()
+    stats_row = conn.execute(
+        """
+        SELECT
+            COUNT(*) AS total,
+            COALESCE(SUM(CASE WHEN cc_department IS NOT NULL THEN 1 ELSE 0 END), 0) AS cc,
+            COALESCE(SUM(CASE WHEN duplicate_count > 1 THEN 1 ELSE 0 END), 0) AS duplicates,
+            COALESCE(SUM(CASE WHEN needs_review = 0 AND UPPER(status) != 'APPROVED' THEN 1 ELSE 0 END), 0) AS auto_routed,
+            COALESCE(SUM(CASE WHEN UPPER(status) = 'APPROVED' THEN 1 ELSE 0 END), 0) AS approved,
+            COALESCE(SUM(CASE WHEN needs_review = 1 THEN 1 ELSE 0 END), 0) AS needs_review
+        FROM complaints
+        """
+    ).fetchone()
     conn.close()
 
-    return {"items": [row_to_complaint(r) for r in rows]}
+    return {
+        "complaints": [row_to_complaint(row) for row in rows],
+        "total": total,
+        "page": page,
+        "limit": limit,
+        "total_pages": (total + limit - 1) // limit,
+        "stats": dict(stats_row),
+    }
 
 
 @router.get("/{complaint_id}")
@@ -186,40 +232,41 @@ def update_complaint(complaint_id: int, payload: ComplaintUpdate) -> dict:
         conn.close()
         raise HTTPException(status_code=404, detail="Complaint not found")
 
-    updates, params = [], []
+    changes = payload.model_dump(exclude_unset=True)
 
-    if payload.status is not None:
-        if payload.status not in {"Open", "In Progress", "Resolved"}:
+    if "status" in changes and changes["status"] is not None:
+        if changes["status"] not in {"Open", "In Progress", "Resolved", "APPROVED"}:
             conn.close()
             raise HTTPException(status_code=400, detail="Invalid status value")
-        updates.append("status = ?")
-        params.append(payload.status)
 
-    if payload.department is not None:
-        if payload.department not in VALID_DEPARTMENTS:
+    if "department" in changes:
+        if changes["department"] not in VALID_DEPARTMENTS:
             conn.close()
             raise HTTPException(status_code=400, detail="Invalid department value")
-        updates.append("department = ?")
-        params.append(payload.department)
-        if existing["cc_department"] == payload.department:
-            updates.append("cc_department = NULL")
 
-    if payload.clear_cc:
-        updates.append("cc_department = NULL")
-    elif payload.cc_department is not None:
-        if payload.cc_department not in DEPARTMENTS:
-            conn.close()
-            raise HTTPException(status_code=400, detail="Invalid cc_department value")
-        updates.append("cc_department = ?")
-        params.append(payload.cc_department)
-
-    if payload.needs_review is not None:
-        updates.append("needs_review = ?")
-        params.append(int(payload.needs_review))
-
-    if not updates:
+    department = changes.get("department", existing["department"])
+    cc_department = changes.get("cc_department", existing["cc_department"])
+    clear_cc = changes.get("clear_cc", False) and "cc_department" not in changes
+    if clear_cc or cc_department == department:
+        cc_department = None
+    elif cc_department is not None and cc_department not in DEPARTMENTS:
         conn.close()
-        return {"complaint": row_to_complaint(existing)}
+        raise HTTPException(status_code=400, detail="Invalid cc_department value")
+
+    updates, params = [], []
+    if "status" in changes and changes["status"] is not None:
+        updates.append("status = ?")
+        params.append(changes["status"])
+    if "department" in changes and changes["department"] is not None:
+        updates.append("department = ?")
+        params.append(department)
+    if "cc_department" in changes or clear_cc or (
+        "department" in changes and existing["cc_department"] == department
+    ):
+        updates.append("cc_department = ?")
+        params.append(cc_department)
+
+    updates.append("needs_review = 0")
 
     params.append(complaint_id)
     with conn:

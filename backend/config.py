@@ -5,6 +5,7 @@ DB_PATH = BASE_DIR / "bhashacivic.db"
 VECTORS_PATH = BASE_DIR / "backend" / "complaint_vectors.npy"
 IDS_PATH = BASE_DIR / "backend" / "complaint_ids.npy"
 DEPT_ANCHORS_PATH = BASE_DIR / "backend" / "dept_anchors.npy"
+BENCHMARK_RESULTS_PATH = BASE_DIR / "backend" / "evaluation" / "results.json"
 
 DEPARTMENTS = [
     "Hydraulic",

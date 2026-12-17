@@ -16,9 +16,9 @@ def embed(text: str) -> np.ndarray:
     if text in _cache:
         return _cache[text]
 
-    api_key = os.environ.get("PARAM_API_KEY")
+    api_key = os.environ.get("BHARATGEN_API_KEY")
     if not api_key:
-        raise RuntimeError("PARAM_API_KEY is missing from environment variables.")
+        raise RuntimeError("BHARATGEN_API_KEY is missing from environment variables.")
 
     r = requests.post(
         URL,
@@ -54,9 +54,9 @@ def embed_batch(texts: List[str], batch_size: int = 32) -> np.ndarray:
             results[i] = _cache[t]
 
     if uncached_indices:
-        api_key = os.environ.get("PARAM_API_KEY")
+        api_key = os.environ.get("BHARATGEN_API_KEY")
         if not api_key:
-            raise RuntimeError("PARAM_API_KEY is missing from environment variables.")
+            raise RuntimeError("BHARATGEN_API_KEY is missing from environment variables.")
 
         for start in range(0, len(uncached_indices), batch_size):
             chunk_idx = uncached_indices[start : start + batch_size]

@@ -1,0 +1,144 @@
+{
+  "routing": {
+    "total_samples": 431,
+    "top1_accuracy_pct": 92.34,
+    "top1_correct": 398,
+    "multi_dept_hit_rate_pct": 97.68,
+    "multi_dept_hits": 421,
+    "cc_flagged_count": 74,
+    "cc_flagged_pct": 17.2,
+    "keyword_accuracy_pct": 38.75,
+    "keyword_correct": 167,
+    "samples": [
+      {
+        "ward": "S (Powai)",
+        "query_text": "Main drinking water pipeline has burst near Powai lake and clean water is flooding the street.",
+        "ground_truth": "Hydraulic",
+        "predicted_primary": "Hydraulic",
+        "predicted_cc": null,
+        "confidence": 0.8936,
+        "needs_review": false,
+        "keyword_guess": "Hydraulic"
+      },
+      {
+        "ward": "F/S (Wadala-Antop Hill)",
+        "query_text": "महोदय, जल आपूर्ति विभाग Gandhi Nagar में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा।",
+        "ground_truth": "Hydraulic",
+        "predicted_primary": "Hydraulic",
+        "predicted_cc": null,
+        "confidence": 0.9049,
+        "needs_review": false,
+        "keyword_guess": "General / Ward Office"
+      },
+      {
+        "ward": "F/S (Wadala-Antop Hill)",
+        "query_text": "Municipal water connection Wadala-Antop Hill mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Otherwise we will protest.",
+        "ground_truth": "Hydraulic",
+        "predicted_primary": "Hydraulic",
+        "predicted_cc": null,
+        "confidence": 0.8389,
+        "needs_review": false,
+        "keyword_guess": "Hydraulic"
+      },
+      {
+        "ward": "P/N (Malad)",
+        "query_text": "A traffic jam is blocking the junction during rush hour.",
+        "ground_truth": "Roads",
+        "predicted_primary": "Roads",
+        "predicted_cc": null,
+        "confidence": 0.9969,
+        "needs_review": false,
+        "keyword_guess": "Roads"
+      },
+      {
+        "ward": "G/N (Dharavi-Matunga)",
+        "query_text": "Kachra collection van Sector 7 area mein bilkul nahi aati, ghar ghar se kachra sadak par phenkna padta hai.",
+        "ground_truth": "SWM",
+        "predicted_primary": "Roads",
+        "predicted_cc": "SWM",
+        "confidence": 0.3788,
+        "needs_review": true,
+        "keyword_guess": "Roads"
+      },
+      {
+        "ward": "R/N (Dahisar)",
+        "query_text": "Public bins are overflowing near the local market",
+        "ground_truth": "SWM",
+        "predicted_primary": "SWM",
+        "predicted_cc": null,
+        "confidence": 0.9245,
+        "needs_review": false,
+        "keyword_guess": "General / Ward Office"
+      },
+      {
+        "ward": "F/S (Wadala-Antop Hill)",
+        "query_text": "నివాస ప్రాంతంలో నీరు నిలిచిపోయింది",
+        "ground_truth": "Storm Water Drain",
+        "predicted_primary": "Hydraulic",
+        "predicted_cc": "Storm Water Drain",
+        "confidence": 0.5654,
+        "needs_review": true,
+        "keyword_guess": "General / Ward Office"
+      },
+      {
+        "ward": "C (Girgaon-Marine Lines)",
+        "query_text": "महोदय, Power cut every day in Girgaon-Marine Lines for hours, complaint filed 5 din ago no action.",
+        "ground_truth": "Electric",
+        "predicted_primary": "Roads",
+        "predicted_cc": "Electric",
+        "confidence": 0.3656,
+        "needs_review": true,
+        "keyword_guess": "General / Ward Office"
+      }
+    ]
+  },
+  "deduplication": {
+    "threshold": 0.83,
+    "accuracy_pct": 100.0,
+    "precision_pct": 100.0,
+    "recall_pct": 100.0,
+    "avg_pos_sim": 0.8948,
+    "avg_neg_sim": 0.6575
+  },
+  "retrieval": {
+    "recall_at_1_pct": 100.0,
+    "recall_at_3_pct": 100.0,
+    "queries": [
+      {
+        "query": "पाण्याचा मुख्य पाईप फुटला आहे",
+        "language": "Marathi",
+        "returned": "Main drinking water pipeline burst and flooded the footpath",
+        "similarity": 0.8842,
+        "correct": true
+      },
+      {
+        "query": "चौराहे पर ट्रैफिक सिग्नल खराब है",
+        "language": "Hindi",
+        "returned": "Traffic signal broken at main highway junction causing heavy jam",
+        "similarity": 0.8553,
+        "correct": true
+      },
+      {
+        "query": "कचरे का ढेर लगा है और बदबू आ रही है",
+        "language": "Hindi",
+        "returned": "Garbage dump overflowing with foul smell and mosquitoes",
+        "similarity": 0.8817,
+        "correct": true
+      },
+      {
+        "query": "बिजली का तार टूट कर सड़क पर लटक रहा है",
+        "language": "Hindi",
+        "returned": "High voltage electric wire snapped and hanging on road",
+        "similarity": 0.8933,
+        "correct": true
+      },
+      {
+        "query": "बरसाती नाला जाम हो गया है",
+        "language": "Hindi",
+        "returned": "Monsoon rainwater clogged inside storm water nallah",
+        "similarity": 0.8226,
+        "correct": true
+      }
+    ]
+  }
+}

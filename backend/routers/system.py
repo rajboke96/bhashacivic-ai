@@ -1,6 +1,10 @@
+import json
+
 from fastapi import APIRouter
+from fastapi import HTTPException
 
 from backend.config import (
+    BENCHMARK_RESULTS_PATH,
     DEPARTMENTS,
     DUPLICATE_THRESHOLD,
     MIN_RELEVANCE_SCORE,
@@ -34,6 +38,14 @@ def get_meta() -> dict:
         "core_departments": DEPARTMENTS,
         "wards": MUMBAI_WARDS,
     }
+
+
+@router.get("/benchmark")
+def get_benchmark() -> dict:
+    if not BENCHMARK_RESULTS_PATH.is_file():
+        raise HTTPException(status_code=404, detail="Benchmark results are not available")
+    with BENCHMARK_RESULTS_PATH.open(encoding="utf-8") as results_file:
+        return json.load(results_file)
 
 
 @router.get("/stats")
