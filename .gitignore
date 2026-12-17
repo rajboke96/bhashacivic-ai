@@ -5,11 +5,6 @@ node_modules/
 frontend/dist/
 .env
 .env.local
-bhashacivic.db
-bhashacivic.db-wal
-bhashacivic.db-shm
-backend/complaint_vectors.npy
-backend/complaint_ids.npy
 data/raw/
 pandas_practise/
 planning/
