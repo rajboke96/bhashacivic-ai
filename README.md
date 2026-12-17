@@ -24,7 +24,7 @@ In the evaluation set, the Marathi query **“पाण्याचा मुख
 - Civic grievance operators
 - Citizens filing complaints in their native language
 
-**Project links (replace with deployment URLs before submission):** [Live Dashboard (Vercel)](https://YOUR-VERCEL-APP.vercel.app) · [Live FastAPI Docs (Render)](https://YOUR-RENDER-SERVICE.onrender.com/docs)
+**Project links (replace with deployment URLs before submission):** [Live Dashboard (Vercel)](https://frontend-five-green-o5rdkfmux1.vercel.app) · [Live FastAPI Docs (Render)](https://bhashacivic-ai.onrender.com/docs)
 
 ### Request flow
 
