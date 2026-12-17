@@ -1,10 +1,10 @@
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DB_PATH = BASE_DIR / "bhashacivic.db"
-VECTORS_PATH = BASE_DIR / "backend" / "complaint_vectors.npy"
-IDS_PATH = BASE_DIR / "backend" / "complaint_ids.npy"
-DEPT_ANCHORS_PATH = BASE_DIR / "backend" / "dept_anchors.npy"
+DB_PATH = BASE_DIR / "data" / "bhashacivic.db"
+VECTORS_PATH = BASE_DIR / "data" / "complaint_vectors.npy"
+IDS_PATH = BASE_DIR / "data" / "complaint_ids.npy"
+DEPT_ANCHORS_PATH = BASE_DIR / "data" / "dept_anchors.npy"
 BENCHMARK_RESULTS_PATH = BASE_DIR / "backend" / "evaluation" / "results.json"
 
 DEPARTMENTS = [
