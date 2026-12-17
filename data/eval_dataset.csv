@@ -1,0 +1,16 @@
+id,text,ward,department
+1,"Main drinking water pipeline has burst near Powai lake and clean water is flooding the street.",S (Powai),Hydraulic
+2,"Very low water pressure on Kurla Station Road, no water coming in household taps.",L (Kurla-Vidyavihar),Hydraulic
+3,"Booked municipal water tanker two days ago for Powai Hiranandani area but it has not arrived yet.",S (Powai),Hydraulic
+4,"Deep potholes on Bandra East main road are causing two-wheelers to skid and crash.",H/E (Bandra East),Roads
+5,"Large potholes on Kurla LBS Marg are causing severe daily traffic jams.",L (Kurla-Vidyavihar),Roads
+6,"Road surface is badly damaged with deep craters in Malad area.",P/N (Malad),Roads
+7,"Garbage collection van has not visited Govandi area for four days, causing foul smell.",M/E (Govandi-Mankhurd),SWM
+8,"Municipal sanitation workers have stopped sweeping Malad colony and garbage is piling up.",P/N (Malad),SWM
+9,"Trash is accumulating on the streets in Kurla because the garbage truck did not come.",L (Kurla-Vidyavihar),SWM
+10,"Streetlights on Kurla LBS Marg have been non-functional for a week leaving the road dark at night.",L (Kurla-Vidyavihar),Electricity
+11,"Street lamps in Govandi area are broken, making it unsafe to walk at night.",M/E (Govandi-Mankhurd),Electricity
+12,"Streetlights are completely off in Bandra East causing pitch darkness after sunset.",H/E (Bandra East),Electricity
+13,"Rainwater and sewage overflow inside Malad subway has blocked traffic movement.",P/N (Malad),Storm Water Drain
+14,"Choked sewer line in Kurla is causing dirty drain water to overflow outside homes.",L (Kurla-Vidyavihar),Storm Water Drain
+15,"Blocked stormwater drain is causing sewage water to flow onto Bandra road.",H/E (Bandra East),Storm Water Drain

@@ -1,0 +1,432 @@
+id,text,ward,department,severity,sla_days,source
+1,Main drinking water pipeline has burst near Powai lake and clean water is flooding the street.,S (Powai),Hydraulic,High,7,BMC_Anchor
+2,"Very low water pressure on Kurla Station Road, no water coming in household taps.",L (Kurla-Vidyavihar),Hydraulic,High,7,BMC_Anchor
+3,Booked municipal water tanker two days ago for Powai Hiranandani area but it has not arrived yet.,S (Powai),Hydraulic,High,7,BMC_Anchor
+4,Deep potholes on Bandra East main road are causing two-wheelers to skid and crash.,H/E (Bandra East),Roads,High,7,BMC_Anchor
+5,Large potholes on Kurla LBS Marg are causing severe daily traffic jams.,L (Kurla-Vidyavihar),Roads,High,7,BMC_Anchor
+6,Road surface is badly damaged with deep craters in Malad area.,P/N (Malad),Roads,High,7,BMC_Anchor
+7,"Garbage collection van has not visited Govandi area for four days, causing foul smell.",M/E (Govandi-Mankhurd),SWM,High,7,BMC_Anchor
+8,Municipal sanitation workers have stopped sweeping Malad colony and garbage is piling up.,P/N (Malad),SWM,High,7,BMC_Anchor
+9,Trash is accumulating on the streets in Kurla because the garbage truck did not come.,L (Kurla-Vidyavihar),SWM,High,7,BMC_Anchor
+10,Streetlights on Kurla LBS Marg have been non-functional for a week leaving the road dark at night.,L (Kurla-Vidyavihar),Electric,High,7,BMC_Anchor
+11,"Street lamps in Govandi area are broken, making it unsafe to walk at night.",M/E (Govandi-Mankhurd),Electric,High,7,BMC_Anchor
+12,Streetlights are completely off in Bandra East causing pitch darkness after sunset.,H/E (Bandra East),Electric,High,7,BMC_Anchor
+13,Rainwater and sewage overflow inside Malad subway has blocked traffic movement.,P/N (Malad),Storm Water Drain,High,7,BMC_Anchor
+14,Choked sewer line in Kurla is causing dirty drain water to overflow outside homes.,L (Kurla-Vidyavihar),Storm Water Drain,High,7,BMC_Anchor
+15,Blocked stormwater drain is causing sewage water to flow onto Bandra road.,H/E (Bandra East),Storm Water Drain,High,7,BMC_Anchor
+16,"महोदय, Low water pressure in Colaba-Fort pipeline, taps mein paani bahut kam aata hai subah. Kripya jald samadhan karein.",A (Colaba-Fort),Hydraulic,Medium,11,CivicAssist_HF
+17,"पिछले a month से हमारे इलाके Bandra East में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं। Please take urgent action.",H/E (Bandra East),Hydraulic,Low,25,CivicAssist_HF
+18,"महोदय, Sir humara water tanker Mandvi-Masjid area mein nahi aata, complaint diye 5 din ho gaye. कृपया जल्द कार्रवाई करें।",B (Mandvi-Masjid),Hydraulic,Medium,2,CivicAssist_HF
+19,పది రోజులుగా నీటి సరఫరా సరిగా లేదు. దయచేసి ఎవరైనా వచ్చి సమస్య చూడండి.,H/W (Bandra West),Hydraulic,Medium,10,CivicAssist_HF
+20,మురికిగా ఉన్న నీరు సరఫరా అవుతోంది,M/E (Govandi-Mankhurd),Hydraulic,Medium,17,CivicAssist_HF
+21,"Sir/Madam, पीने के पानी की सप्लाई Ward 12 में हफ्ते में सिर्फ एक बार आती है, बहुत परेशानी है। Sadar naman.",M/W (Chembur West),Hydraulic,Medium,7,CivicAssist_HF
+22,"Namaste sir, Municipal water connection Gwalior mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Bahut pareshaan hain hum log.",C (Girgaon-Marine Lines),Hydraulic,Medium,10,CivicAssist_HF
+23,"पिछले 10 din से हमारे इलाके Adhartal में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं। कृपया जल्द कार्रवाई करें।",K/W (Andheri West-Juhu),Hydraulic,Low,7,CivicAssist_HF
+24,"Dear officer, Hamare Ranchi mohalle mein pichle 10 din se paani nahi aa raha hai, jaldi thik karwaye. Sadar naman.",K/E (Andheri East),Hydraulic,Medium,9,CivicAssist_HF
+25,"महोदय, हैंडपंप Ghatkopar में खराब पड़ा है 10 din से, गांव में पानी की भारी किल्लत है। Kripya jald samadhan karein.",N (Ghatkopar),Hydraulic,High,3,CivicAssist_HF
+26,"महोदय, जल आपूर्ति विभाग Gandhi Nagar में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा।",F/S (Wadala-Antop Hill),Hydraulic,Low,14,CivicAssist_HF
+27,"Respected Sir, जल संकट Ranchi क्षेत्र में 20 din से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। Bahut pareshaan hain hum log.",D (Worli-Prabhadevi),Hydraulic,Critical,1,CivicAssist_HF
+28,మా కాలనీలో కొన్ని ఇళ్లకే నీళ్లు వస్తున్నాయి. మిగతా వాళ్లకు అసలు రావడం లేదు.,L (Kurla-Vidyavihar),Hydraulic,Critical,15,CivicAssist_HF
+29,"Water quality test chahiye Kotwali area area mein, paani ka rang peela aa raha hai 20 din se. Otherwise we will protest.",M/E (Govandi-Mankhurd),Hydraulic,High,17,CivicAssist_HF
+30,"Municipal water connection Wright Town mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Otherwise we will protest.",S (Bhandup-Mulund),Hydraulic,High,2,CivicAssist_HF
+31,"Namaste sir, जल आपूर्ति विभाग Shastri Colony में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा। Kripya jald samadhan karein.",K/W (Andheri West-Juhu),Hydraulic,Low,14,CivicAssist_HF
+32,నీటి పైపులైన్ నుంచి నిరంతరం లీకేజీ అవుతోంది,F/N (Sion-Dharavi),Hydraulic,Low,20,CivicAssist_HF
+33,"Respected Sir, Illegal water connection Gandhi Nagar mein hone se hamari colony mein paani ka pressure kam ho gaya hai. Otherwise we will protest.",K/E (Andheri East),Hydraulic,Medium,15,CivicAssist_HF
+34,"Dear officer, पानी की टंकी Byculla-Mazgaon में गंदा पानी आ रहा है, बीमारी फैलने का डर है। Bahut pareshaan hain hum log.",E (Byculla-Mazgaon),Hydraulic,Medium,7,CivicAssist_HF
+35,"पीने के पानी की सप्लाई Sion-Dharavi में हफ्ते में सिर्फ एक बार आती है, बहुत परेशानी है। Kripya jald samadhan karein.",F/N (Sion-Dharavi),Hydraulic,Low,9,CivicAssist_HF
+36,"Respected Sir, जल आपूर्ति विभाग Shastri Colony में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा।",L (Kurla-Vidyavihar),Hydraulic,High,4,CivicAssist_HF
+37,"Municipal water connection Colaba-Fort mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai.",A (Colaba-Fort),Hydraulic,High,3,CivicAssist_HF
+38,"Namaste sir, Municipal water connection Byculla-Mazgaon mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Otherwise we will protest.",E (Byculla-Mazgaon),Hydraulic,High,4,CivicAssist_HF
+39,"Sir/Madam, Low water pressure in Adhartal pipeline, taps mein paani bahut kam aata h subah. Bahut pareshaan hain hum log.",A (Colaba-Fort),Hydraulic,Critical,6,CivicAssist_HF
+40,"Dear officer, हैंडपंप Sector 7 में खराब पड़ा है 15 din से, गांव में पानी की भारी किल्लत है। Otherwise we will protest.",T (Mulund),Hydraulic,Medium,13,CivicAssist_HF
+41,"Water supply valve Model Town colony mein kharab hai, sirf ek ghanta paani aata hai roz. Otherwise we will protest.",C (Girgaon-Marine Lines),Hydraulic,Critical,11,CivicAssist_HF
+42,"Sir humara water tanker Andheri East area mein nahi aata, complaint diye a month ho gaye.",K/E (Andheri East),Hydraulic,Low,12,CivicAssist_HF
+43,"हैंडपंप Wright Town में खराब पड़ा है 1 hafta से, गांव में पानी की भारी किल्लत है।",H/W (Bandra West),Hydraulic,Critical,1,CivicAssist_HF
+44,"महोदय, Illegal water connection Kotwali area mein hone se hamari colony mein paani ka pressure kam ho gaya hai. Thank you.",S (Bhandup-Mulund),Hydraulic,Low,14,CivicAssist_HF
+45,"टंकी का पानी Andheri West-Juhu में सीवर के पानी से मिल गया है, तुरंत जांच करवाएं। Please take urgent action.",K/W (Andheri West-Juhu),Hydraulic,Medium,8,CivicAssist_HF
+46,"Sir/Madam, टंकी का पानी Kotwali area में सीवर के पानी से मिल गया है, तुरंत जांच करवाएं। Bahut pareshaan hn hum log.",B (Mandvi-Masjid),Hydraulic,Medium,4,CivicAssist_HF
+47,"Municipal water connection Ranchi mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Otherwise we will protest.",G/N (Dharavi-Matunga),Hydraulic,Critical,7,CivicAssist_HF
+48,"Sir/Madam, हैंडपंप Kurla-Vidyavihar में खराब पड़ा है 2 hafte से, गांव में पानी की भारी किल्लत है। Please take urgent action.",L (Kurla-Vidyavihar),Hydraulic,Low,12,CivicAssist_HF
+49,"Namaste sir, Water supply valve Ward 12 colony mein kharab hai, sirf ek ghanta paani aata hai roz. कृपया जल्द कार्रवाई करें।",L (Kurla-Vidyavihar),Hydraulic,Medium,13,CivicAssist_HF
+50,"Municipal water connection Raipur mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Kripya jald samadhan karein.",S (Bhandup-Mulund),Hydraulic,High,5,CivicAssist_HF
+51,"Namaste sir, Sir humara water tanker Adhartal area mein nahi aata, complaint diye 15 din ho gaye. Please take urgent action.",P/N (Malad),Hydraulic,Medium,9,CivicAssist_HF
+52,"Sir/Madam, Illegal water connection Sector 7 mein hone se hamari colony mein paani ka pressure kam ho gaya h. Bahut pareshaan hain hum log.",E (Byculla-Mazgaon),Hydraulic,Low,11,CivicAssist_HF
+53,"जल संकट Madan Mahal क्षेत्र में 15 din से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। Kripya jald samadhan karein.",B (Mandvi-Masjid),Hydraulic,Low,10,CivicAssist_HF
+54,"Namaste sir, Illegal water connection Ranchi mein hone se hamari colony mein paani ka pressure kam ho gaya hai. Please take urgent action.",P/N (Malad),Hydraulic,Low,3,CivicAssist_HF
+55,మా వీధిలో నీటి ఒత్తిడి చాలా తక్కువగా ఉంది,L (Kurla-Vidyavihar),Hydraulic,Medium,14,CivicAssist_HF
+56,"Sir/Madam, पानी की टंकी Gandhi Nagar में गंदा पानी आ रहा है, बीमारी फैलने का डर है। Thank you.",K/W (Andheri West-Juhu),Hydraulic,Medium,4,CivicAssist_HF
+57,"महोदय, Low water pressure in Kotwali area pipeline, taps mein paani bahut kam aata hai subah. Bahut pareshaan hain hum log.",N (Ghatkopar),Hydraulic,Critical,6,CivicAssist_HF
+58,"Namaste sir, जल संकट Raipur क्षेत्र में 2 hafte से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। कृपया जल्द कार्रवाई करें।",R/S (Kandivali),Hydraulic,Low,16,CivicAssist_HF
+59,"Dear officer, पिछले 3 days से हमारे इलाके Bandra West में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं।",H/W (Bandra West),Hydraulic,High,25,CivicAssist_HF
+60,"Respected Sir, Borewell Model Town me kharab pada hai one week se, paani ki bahut dikkat ho rahi hai, koi repair nhi kar raha. Otherwise we will protest.",G/S (Dadar-Mahim),Hydraulic,Low,14,CivicAssist_HF
+61,"Municipal water connection Wadala-Antop Hill mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Otherwise we will protest.",F/S (Wadala-Antop Hill),Hydraulic,Medium,2,CivicAssist_HF
+62,"Sir/Madam, Hamare Dharavi-Matunga mohalle mein pichle a month se paani nahi aa raha hai, jaldi thik karwaye.",G/N (Dharavi-Matunga),Hydraulic,High,19,CivicAssist_HF
+63,"Dear officer, Paani ki tanker mangwane ke liye Andheri East nagar nigam ko 5 din pehle likha tha, koi tanker nahi bheja gaya. Kripya jald samadhan karein.",K/E (Andheri East),Hydraulic,Low,14,CivicAssist_HF
+64,"Hamare Kurla-Vidyavihar mohalle mein pichle 3 days se paani nhi aa raha hai, jldi thik karwaye. Kripya jald samadhan karein.",L (Kurla-Vidyavihar),Hydraulic,Medium,6,CivicAssist_HF
+65,"महोदय, Low water pressure in Sector 7 pipeline, taps mein paani bahut kam aata hai subah.",K/W (Andheri West-Juhu),Hydraulic,Low,10,CivicAssist_HF
+66,"Sir/Madam, Water quality test chahiye Raipur area mein, paani ka rang peela aa raha hai two weeks se.",M/E (Govandi-Mankhurd),Hydraulic,Low,7,CivicAssist_HF
+67,"हैंडपंप Byculla-Mazgaon में खराब पड़ा है 3 days से, गांव में पानी की भारी किल्लत है। Kripya jald samadhan karein.",E (Byculla-Mazgaon),Hydraulic,Medium,4,CivicAssist_HF
+68,"Namaste sir, Municipal water connection Gandhi Nagar mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Thank you.",C (Girgaon-Marine Lines),Hydraulic,High,5,CivicAssist_HF
+69,"Namaste sir, There has been no water supply in Model Town for the last 15 din. Please resolve urgently.",M/E (Govandi-Mankhurd),Hydraulic,Medium,19,CivicAssist_HF
+70,"Namaste sir, Sir humara water tanker Kurla-Vidyavihar area mein nhi aata, complaint diye 15 din ho gaye. कृपया जल्द कार्रवाई करें।",L (Kurla-Vidyavihar),Hydraulic,Medium,14,CivicAssist_HF
+71,"Respected Sir, पानी की टंकी Madan Mahal में गंदा पानी आ रहा है, बीमारी फैलने का डर है। कृपया जल्द कार्रवाई करें।",L (Kurla-Vidyavihar),Hydraulic,Low,8,CivicAssist_HF
+72,"Namaste sir, Hamare Napier Town mohalle mein pichle a month se paani nahi aa raha hai, jaldi thik karwaye. कृपया जल्द कार्रवाई करें।",D (Worli-Prabhadevi),Hydraulic,Medium,3,CivicAssist_HF
+73,"Respected Sir, Paani ki tanker mangwane ke liye Byculla-Mazgaon nagar nigam ko 1 mahine pehle likha tha, koi tanker nahi bheja gaya. Thank you.",E (Byculla-Mazgaon),Hydraulic,Low,11,CivicAssist_HF
+74,రోజూ ఉదయం నీళ్లు వచ్చే టైమ్‌కి రావడం లేదు. వచ్చినా పది నిమిషాలకే ఆగిపోతున్నాయి.,H/W (Bandra West),Hydraulic,High,2,CivicAssist_HF
+75,రాత్రి మాత్రమే నీళ్లు వదులుతున్నారు. ఆ టైమ్‌లో నీళ్లు పట్టుకోవడం చాలా కష్టంగా ఉంది.,R/C (Borivali Central),Hydraulic,Low,7,CivicAssist_HF
+76,"Namaste sir, हैंडपंप Andheri East में खराब पड़ा है one week से, गांव में पानी की भारी किल्लत है। Otherwise we will protest.",K/E (Andheri East),Hydraulic,Medium,5,CivicAssist_HF
+77,"महोदय, Municipal water connection Gandhi Nagar mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Otherwise we will protest.",R/N (Dahisar),Hydraulic,High,7,CivicAssist_HF
+78,"हैंडपंप Kurla-Vidyavihar में खराब पड़ा है a month से, गांव में पानी की भारी किल्लत है। Kripya jald samadhan karein.",L (Kurla-Vidyavihar),Hydraulic,Medium,1,CivicAssist_HF
+79,"टंकी का पानी Andheri East में सीवर के पानी से मिल गया है, तुरंत जांच करवाएं। Bahut pareshaan hain hum log.",K/E (Andheri East),Hydraulic,Medium,5,CivicAssist_HF
+80,"पीने के पानी की सप्लाई Madan Mahal में हफ्ते में सिर्फ एक बार आती है, बहुत परेशानी है। Thank you.",K/E (Andheri East),Hydraulic,Medium,5,CivicAssist_HF
+81,"Respected Sir, जल संकट Malad क्षेत्र में 20 din से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। कृपया जल्द कार्रवाई करें।",P/N (Malad),Hydraulic,Medium,8,CivicAssist_HF
+82,"टंकी का पानी Ranchi में सीवर के पानी से मिल गया है, तुरंत जांच करवाएं। Please take urgent action.",F/S (Wadala-Antop Hill),Hydraulic,Low,23,CivicAssist_HF
+83,"जल संकट Napier Town क्षेत्र में 1 hafta से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है।",N (Ghatkopar),Hydraulic,High,7,CivicAssist_HF
+84,"Dear officer, Water quality test chahiye Andheri East area mein, paani ka rang peela aa raha hai 20 din se. Sadar naman.",K/E (Andheri East),Hydraulic,Medium,14,CivicAssist_HF
+85,"Sir/Madam, जल आपूर्ति विभाग Ward 12 में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा। Kripya jald samadhan karein.",D (Worli-Prabhadevi),Hydraulic,High,2,CivicAssist_HF
+86,"पीने के पानी की सप्लाई Wright Town में हफ्ते में सिर्फ एक बार आती है, बहुत परेशानी है।",G/N (Dharavi-Matunga),Hydraulic,Low,5,CivicAssist_HF
+87,"Sir/Madam, पीने के पानी की सप्लाई Dadar-Mahim में हफ्ते में सिर्फ एक बार आती है, बहुत परेशानी है। Please take urgent action.",G/S (Dadar-Mahim),Hydraulic,High,4,CivicAssist_HF
+88,"Dear officer, हैंडपंप Andheri East में खराब पड़ा है 3 days से, गांव में पानी की भारी किल्लत है।",K/E (Andheri East),Hydraulic,Low,1,CivicAssist_HF
+89,"Namaste sir, हैंडपंप Napier Town में खराब पड़ा है 20 din से, गांव में पानी की भारी किल्लत है। Kripya jald samadhan karein.",K/W (Andheri West-Juhu),Hydraulic,High,9,CivicAssist_HF
+90,"Municipal water connection Model Town mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. कृपया जल्द कार्रवाई करें।",H/E (Bandra East),Hydraulic,Critical,3,CivicAssist_HF
+91,"जल संकट Bandra East क्षेत्र में 1 hafta से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। Bahut pareshaan hain hum log.",H/E (Bandra East),Hydraulic,Low,6,CivicAssist_HF
+92,నీటి ట్యాంకు నుంచి సరఫరా కావడం లేదు,L (Kurla-Vidyavihar),Hydraulic,Medium,30,CivicAssist_HF
+93,The public water tap has been broken for three days,M/W (Chembur West),Hydraulic,Low,3,CivicAssist_HF
+94,"Dear officer, Illegal water connection Ward 12 mein hone se hamari colony mein paani ka pressure kam ho gaya h. Sadar naman.",M/E (Govandi-Mankhurd),Hydraulic,High,15,CivicAssist_HF
+95,"Respected Sir, टंकी का पानी Adhartal में सीवर के पानी से मिल गया है, तुरंत जांच करवाएं। Sadar naman.",P/N (Malad),Hydraulic,Low,9,CivicAssist_HF
+96,"Municipal water connection Madan Mahal mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Thank you.",D (Worli-Prabhadevi),Hydraulic,Low,9,CivicAssist_HF
+97,కుళాయి తిప్పితే మురికి నీళ్లు వస్తున్నాయి. మంచి నీళ్లు రావడం లేదు.,N (Ghatkopar),Hydraulic,Critical,4,CivicAssist_HF
+98,"Sir humara water tanker Wright Town area mein nahi aata, complaint diye 3 days ho gaye. Kripya jald samadhan karein.",H/E (Bandra East),Hydraulic,High,6,CivicAssist_HF
+99,"Respected Sir, टंकी का पानी Ghatkopar में सीवर के पानी से मिल गया है, तुरंत जांच करवाएं। Sadar naman.",N (Ghatkopar),Hydraulic,Critical,1,CivicAssist_HF
+100,"महोदय, There has been no water supply in Mandvi-Masjid for the last 1 mahine. Please resolve urgently. कृपया जल्द कार्रवाई करें।",B (Mandvi-Masjid),Hydraulic,Medium,2,CivicAssist_HF
+101,"Dear officer, Municipal water connection Kurla-Vidyavihar mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Sadar naman.",L (Kurla-Vidyavihar),Hydraulic,Critical,7,CivicAssist_HF
+102,"Dear officer, Water quality test chahiye Wadala-Antop Hill area mein, paani ka rang peela aa raha hai 20 din se. कृपया जल्द कार्रवाई करें।",F/S (Wadala-Antop Hill),Hydraulic,High,9,CivicAssist_HF
+103,"Dear officer, Sir humara water tanker Raipur area mein nahi aata, complaint diye 1 hafta ho gaye.",G/N (Dharavi-Matunga),Hydraulic,Medium,3,CivicAssist_HF
+104,"महोदय, Borewell Chembur West me kharab pada hai 1 hafta se, paani ki bahut dikkat ho rahi hai, koi repair nahi kar raha.",M/W (Chembur West),Hydraulic,Low,8,CivicAssist_HF
+105,"Sir/Madam, Sir humara water tanker Sector 7 area mein nahi aata, complaint diye 20 din ho gaye. Bahut pareshaan hain hum log.",G/S (Dadar-Mahim),Hydraulic,Medium,9,CivicAssist_HF
+106,"Namaste sir, टंकी का पानी Raipur में सीवर के पानी से मिल गया है, तुरंत जांच करवाएं। Sadar naman.",M/W (Chembur West),Hydraulic,Critical,8,CivicAssist_HF
+107,"महोदय, पिछले 10 din से हमारे इलाके Ward 12 में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं। Please take urgent action.",F/S (Wadala-Antop Hill),Hydraulic,Medium,7,CivicAssist_HF
+108,"जल संकट Dharavi-Matunga क्षेत्र में 1 mahine से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। Thank you.",G/N (Dharavi-Matunga),Hydraulic,Medium,15,CivicAssist_HF
+109,"पानी की टंकी Mandvi-Masjid में गंदा पानी आ रहा है, बीमारी फैलने का डर है। Sadar naman.",B (Mandvi-Masjid),Hydraulic,Medium,4,CivicAssist_HF
+110,"महोदय, Borewell Goregaon me kharab pada h two weeks se, paani ki bahut dikkat ho rahi hai, koi repair nhi kar raha. Otherwise we will protest.",P/S (Goregaon),Hydraulic,High,8,CivicAssist_HF
+111,"Respected Sir, There has been no water supply in Wadala-Antop Hill for the last 3 din. Please resolve urgently. Sadar naman.",F/S (Wadala-Antop Hill),Hydraulic,Low,2,CivicAssist_HF
+112,"महोदय, Sir humara water tanker Madan Mahal area mein nahi aata, complaint diye 2 hafte ho gaye. Thank you.",R/S (Kandivali),Hydraulic,Low,6,CivicAssist_HF
+113,Traffic signal is not working at the junction,G/N (Dharavi-Matunga),Roads,High,9,CivicAssist_HF
+114,Illegal roadside parking is obstructing moving traffic,K/W (Andheri West-Juhu),Roads,Medium,14,CivicAssist_HF
+115,पैदल यात्रियों के लिए क्रॉसिंग नहीं है इस समस्या का समाधान किया जाए।,E (Byculla-Mazgaon),Roads,High,11,CivicAssist_HF
+116,मुख्य चौराहे पर रोज जाम लगता है,G/N (Dharavi-Matunga),Roads,Medium,12,CivicAssist_HF
+117,The traffic signal at the intersection is broken.,F/N (Sion-Dharavi),Roads,High,7,CivicAssist_HF
+118,రద్దీ సమయంలో ట్రాఫిక్ పోలీసులు ఉండడం లేదు,F/N (Sion-Dharavi),Roads,Low,7,CivicAssist_HF
+119,गड्ढों के कारण वाहन धीमे चलते हैं,D (Worli-Prabhadevi),Roads,Medium,14,CivicAssist_HF
+120,चौराहे पर ट्रैफिक संकेत दिखाई नहीं देते कृपया जल्द कार्रवाई करें।,P/N (Malad),Roads,Medium,16,CivicAssist_HF
+121,A traffic jam is blocking the junction during rush hour.,P/N (Malad),Roads,Medium,11,CivicAssist_HF
+122,स्कूल के समय सड़क पर जाम हो जाता है,H/E (Bandra East),Roads,Medium,9,CivicAssist_HF
+123,सड़क पर अवैध पार्किंग से रास्ता बंद है,E (Byculla-Mazgaon),Roads,Low,34,CivicAssist_HF
+124,కూడలిలో ట్రాఫిక్ సూచికలు కనిపించడం లేదు,P/S (Goregaon),Roads,Medium,12,CivicAssist_HF
+125,The traffic signal timing causes long queues.,M/W (Chembur West),Roads,Low,44,CivicAssist_HF
+126,A broken traffic signal is causing confusion at the intersection,B (Mandvi-Masjid),Roads,Medium,9,CivicAssist_HF
+127,అక్రమ పార్కింగ్ వల్ల దారి మూసుకుపోతోంది,A (Colaba-Fort),Roads,High,8,CivicAssist_HF
+128,Double parking is slowing traffic near the hospital.,S (Bhandup-Mulund),Roads,Low,13,CivicAssist_HF
+129,The traffic signal at the intersection is not working.,G/S (Dadar-Mahim),Roads,High,23,CivicAssist_HF
+130,A traffic jam blocks the junction during evening rush hour.,C (Girgaon-Marine Lines),Roads,Low,14,CivicAssist_HF
+131,मुख्य चौराहे पर रोज जाम लगता है कृपया जल्द कार्रवाई करें।,L (Kurla-Vidyavihar),Roads,Low,11,CivicAssist_HF
+132,Traffic congestion is building up near the railway crossing,K/W (Andheri West-Juhu),Roads,Low,33,CivicAssist_HF
+133,गड्ढों के कारण वाहन धीमे चलते हैं इस समस्या का समाधान किया जाए।,C (Girgaon-Marine Lines),Roads,Medium,7,CivicAssist_HF
+134,Please improve traffic control near the busy market.,N (Ghatkopar),Roads,Medium,22,CivicAssist_HF
+135,गलत दिशा में वाहन चलाने से खतरा है कृपया जल्द कार्रवाई करें।,N (Ghatkopar),Roads,Low,39,CivicAssist_HF
+136,ట్రాఫిక్ సిగ్నల్ కొన్ని రోజులుగా పనిచేయడం లేదు,P/N (Malad),Roads,Medium,20,CivicAssist_HF
+137,జంక్షన్ దగ్గర ట్రాఫిక్ పోలీసులు ఉండటం లేదు. ఎవరి ఇష్టం వచ్చినట్టు వాళ్లు వెళ్తున్నారు.,R/S (Kandivali),Roads,Low,5,CivicAssist_HF
+138,తప్పుడు దిశలో వాహనాలు నడపడం ప్రమాదకరంగా ఉంది,L (Kurla-Vidyavihar),Roads,Medium,14,CivicAssist_HF
+139,Vehicles are blocking the junction during school hours.,M/E (Govandi-Mankhurd),Roads,Critical,8,CivicAssist_HF
+140,రోడ్డుపై భారీ వాహనాల రాకపోకలు ఎక్కువగా ఉన్నాయి,P/S (Goregaon),Roads,High,13,CivicAssist_HF
+141,యూ టర్న్ దగ్గర సరైన బోర్డు లేదు. వాహనాలు అకస్మాత్తుగా తిరుగుతున్నాయి.,H/E (Bandra East),Roads,Medium,15,CivicAssist_HF
+142,Poor lane management causes long queues near the market.,P/S (Goregaon),Roads,Medium,14,CivicAssist_HF
+143,"మా ఏరియాలో హెల్మెట్ లేకుండా, రాంగ్ రూట్‌లో వాహనాలు నడుపుతున్నారు.",R/S (Kandivali),Roads,Critical,4,CivicAssist_HF
+144,पैदल यात्रियों के लिए क्रॉसिंग नहीं है,P/N (Malad),Roads,Medium,37,CivicAssist_HF
+145,"మా కాలనీ గేటు దగ్గర ఆటోలు, కార్లు అడ్డంగా పెడుతున్నారు. లోపలికి రావడం కష్టంగా ఉంది.",R/C (Borivali Central),Roads,Medium,12,CivicAssist_HF
+146,రోడ్డు పక్కన వాహనాలు పార్క్ చేయడంతో ట్రాఫిక్ ఆగిపోతోంది.,R/C (Borivali Central),Roads,Low,9,CivicAssist_HF
+147,सड़क पर अवैध पार्किंग से रास्ता बंद है कृपया जल्द कार्रवाई करें।,N (Ghatkopar),Roads,Medium,6,CivicAssist_HF
+148,Traffic congestion repeatedly occurs near the railway crossing.,L (Kurla-Vidyavihar),Roads,Medium,15,CivicAssist_HF
+149,सिग्नल कई दिनों से काम नहीं कर रहा,L (Kurla-Vidyavihar),Roads,High,7,CivicAssist_HF
+150,గుంతల వల్ల వాహనాలు నెమ్మదిగా వెళ్తున్నాయి,G/S (Dadar-Mahim),Roads,Low,4,CivicAssist_HF
+151,పాదచారులు రోడ్డు దాటేందుకు మార్గం లేదు,G/N (Dharavi-Matunga),Roads,Medium,26,CivicAssist_HF
+152,गलत दिशा में वाहन चलाने से खतरा है,S (Bhandup-Mulund),Roads,Critical,3,CivicAssist_HF
+153,రైల్వే గేట్ దగ్గర చాలా సేపు ట్రాఫిక్ నిలిచిపోతోంది. ప్రత్యామ్నాయ ఏర్పాట్లు చేయండి.,F/N (Sion-Dharavi),Roads,Low,29,CivicAssist_HF
+154,ट्रैफिक पुलिस व्यस्त समय में मौजूद नहीं रहती कृपया जल्द कार्रवाई करें।,S (Bhandup-Mulund),Roads,Medium,21,CivicAssist_HF
+155,Heavy traffic is causing long delays near the market,B (Mandvi-Masjid),Roads,Medium,19,CivicAssist_HF
+156,మా స్కూల్ ముందు ఉదయం చాలా ట్రాఫిక్ అవుతోంది. పిల్లలు రోడ్డు దాటలేకపోతున్నారు.,L (Kurla-Vidyavihar),Roads,Medium,12,CivicAssist_HF
+157,Vehicles are blocking the road during peak hours,P/S (Goregaon),Roads,Medium,4,CivicAssist_HF
+158,सड़क पर भारी वाहनों की आवाजाही बहुत ज्यादा है इस समस्या का समाधान किया जाए।,P/N (Malad),Roads,Low,30,CivicAssist_HF
+159,चौराहे पर ट्रैफिक संकेत दिखाई नहीं देते,G/N (Dharavi-Matunga),Roads,Medium,7,CivicAssist_HF
+160,ट्रैफिक पुलिस व्यस्त समय में मौजूद नहीं रहती,R/N (Dahisar),Roads,Low,48,CivicAssist_HF
+161,మా వీధిలో వాహనాలు చాలా వేగంగా వెళ్తున్నాయి. స్పీడ్ బ్రేకర్ వేయించండి.,K/W (Andheri West-Juhu),Roads,Medium,16,CivicAssist_HF
+162,स्कूल के समय सड़क पर जाम हो जाता है इस समस्या का समाधान किया जाए।,S (Bhandup-Mulund),Roads,High,16,CivicAssist_HF
+163,A road closure has caused severe congestion.,M/W (Chembur West),Roads,Medium,11,CivicAssist_HF
+164,సిగ్నల్ పనిచేయడం లేదు. అక్కడ రోజూ వాహనాలు ఒకదానికొకటి అడ్డం పడుతున్నాయి.,F/N (Sion-Dharavi),Roads,Medium,29,CivicAssist_HF
+165,The road merge near the flyover causes daily congestion.,H/E (Bandra East),Roads,High,20,CivicAssist_HF
+166,పాఠశాల సమయాల్లో రోడ్డుపై జామ్ అవుతోంది,S (Bhandup-Mulund),Roads,High,1,CivicAssist_HF
+167,Vehicles are stuck because a junction is poorly managed.,B (Mandvi-Masjid),Roads,Low,12,CivicAssist_HF
+168,Illegal parking is obstructing the main road.,H/W (Bandra West),Roads,High,4,CivicAssist_HF
+169,सिग्नल कई दिनों से काम नहीं कर रहा इस समस्या का समाधान किया जाए।,S (Bhandup-Mulund),Roads,Critical,7,CivicAssist_HF
+170,Traffic repeatedly builds up near the railway crossing.,N (Ghatkopar),Roads,Medium,13,CivicAssist_HF
+171,మార్కెట్ దగ్గర రోడ్డుపై బండ్లు పెట్టడంతో ట్రాఫిక్‌కు ఇబ్బంది అవుతోంది.,L (Kurla-Vidyavihar),Roads,Medium,14,CivicAssist_HF
+172,ప్రధాన కూడలిలో ప్రతిరోజూ ట్రాఫిక్ జామ్ అవుతోంది,S (Bhandup-Mulund),Roads,Medium,3,CivicAssist_HF
+173,सड़क पर भारी वाहनों की आवाजाही बहुत ज्यादा है,M/E (Govandi-Mankhurd),Roads,Low,27,CivicAssist_HF
+174,"Namaste sir, गंदगी की वजह से Sion-Dharavi में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है। Otherwise we will protest.",F/N (Sion-Dharavi),SWM,Medium,11,CivicAssist_HF
+175,"Dear officer, Sewage line Malad mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai.",P/N (Malad),SWM,Critical,5,CivicAssist_HF
+176,"Dear officer, गली में कचरा जलाया जा रहा है Wright Town में, dhuye se saans lene mein takleef ho rahi hai. Thank you.",F/S (Wadala-Antop Hill),SWM,Low,6,CivicAssist_HF
+177,డ్రైనేజీ పక్కన చెత్త వేయడంతో దుర్వాసన వస్తోంది. దయచేసి శుభ్రం చేయించండి.,L (Kurla-Vidyavihar),SWM,Medium,22,CivicAssist_HF
+178,"Dear officer, सफाई विभाग Gandhi Nagar में डोर टू डोर कचरा कलेक्शन बंद कर चुका है 2 hafte से। Otherwise we will protest.",E (Byculla-Mazgaon),SWM,Low,7,CivicAssist_HF
+179,పార్క్‌లో ఎక్కడ చూసినా చెత్తే ఉంది. పిల్లలు ఆడుకోవడానికి కూడా బాగోలేదు.,P/N (Malad),SWM,Low,8,CivicAssist_HF
+180,"महोदय, सफाई विभाग Madan Mahal में डोर टू डोर कचरा कलेक्शन बंद कर चुका है 2 hafte से। Kripya jald samadhan karein.",K/E (Andheri East),SWM,Low,2,CivicAssist_HF
+181,"Kachra collection van Sector 7 area mein bilkul nahi aati, ghar ghar se kachra sadak par phenkna padta hai.",G/N (Dharavi-Matunga),SWM,Low,16,CivicAssist_HF
+182,"सफाई कर्मचारी Andheri West-Juhu मोहल्ले में 20 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Kripya jald samadhan karein.",K/W (Andheri West-Juhu),SWM,Medium,9,CivicAssist_HF
+183,"Respected Sir, Public toilet Raipur ke paas bahut ganda hai, safai nahi hoti kai dino se. Thank you.",P/N (Malad),SWM,Low,21,CivicAssist_HF
+184,"गंदगी की वजह से Napier Town में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है।",L (Kurla-Vidyavihar),SWM,High,9,CivicAssist_HF
+185,"Respected Sir, Sewage line Sector 7 mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Otherwise we will protest.",B (Mandvi-Masjid),SWM,Medium,9,CivicAssist_HF
+186,"Kachra collection van Govandi-Mankhurd area mein bilkul nahi aati, ghar ghar se kachra sadak par phenkna padta hai. Please take urgent action.",M/E (Govandi-Mankhurd),SWM,Low,7,CivicAssist_HF
+187,"महोदय, गली में कचरा जलाया जा रहा है Sion-Dharavi में, dhuye se saans lene mein takleef ho rahi h. Kripya jald samadhan karein.",F/N (Sion-Dharavi),SWM,Medium,1,CivicAssist_HF
+188,"महोदय, Kachra Dahisar colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai. Sadar naman.",R/N (Dahisar),SWM,Medium,16,CivicAssist_HF
+189,"Dear officer, Kachra Gwalior colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai.",C (Girgaon-Marine Lines),SWM,Medium,23,CivicAssist_HF
+190,"सफाई कर्मचारी Dahisar मोहल्ले में 20 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Bahut pareshaan hain hum log.",R/N (Dahisar),SWM,High,2,CivicAssist_HF
+191,"महोदय, सफाई विभाग Raipur में डोर टू डोर कचरा कलेक्शन बंद कर चुका है two weeks से।",E (Byculla-Mazgaon),SWM,Medium,6,CivicAssist_HF
+192,"महोदय, Street sweeping Govandi-Mankhurd area mein band ho gayi hai 2 hafte se, dust aur kachra jama ho gaya hai. Please take urgent action.",M/E (Govandi-Mankhurd),SWM,Medium,3,CivicAssist_HF
+193,"Public toilet Madan Mahal ke paas bahut ganda hai, safai nahi hoti kai dino se.",G/N (Dharavi-Matunga),SWM,High,7,CivicAssist_HF
+194,"Public toilet Govandi-Mankhurd ke paas bahut ganda hai, safai nahi hoti kai dino se. Thank you.",M/E (Govandi-Mankhurd),SWM,High,3,CivicAssist_HF
+195,"महोदय, Sewage line Civil Lines mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Kripya jald samadhan karein.",K/E (Andheri East),SWM,Critical,5,CivicAssist_HF
+196,"Sewage line Kurla-Vidyavihar mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Sadar naman.",L (Kurla-Vidyavihar),SWM,High,6,CivicAssist_HF
+197,"Sir/Madam, गंदगी की वजह से Dharavi-Matunga में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है। Sadar naman.",G/N (Dharavi-Matunga),SWM,Medium,3,CivicAssist_HF
+198,"Sir/Madam, Sewage line Kotwali area mein block ho gayi h, ghar ke andar gandi nali ka kachra bhar raha hai. Kripya jald samadhan karein.",H/E (Bandra East),SWM,High,6,CivicAssist_HF
+199,"नाली Kurla-Vidyavihar में जाम पड़ी है 5 din से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Please take urgent action.",L (Kurla-Vidyavihar),SWM,Low,33,CivicAssist_HF
+200,"Sir/Madam, सफाई कर्मचारी Kotwali area मोहल्ले में 3 days से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Please take urgent action.",F/S (Wadala-Antop Hill),SWM,Low,3,CivicAssist_HF
+201,"Namaste sir, Street sweeping Shastri Colony area mein band ho gayi hai a month se, dust aur kachra jama ho gaya hai. Sadar naman.",M/E (Govandi-Mankhurd),SWM,High,1,CivicAssist_HF
+202,పరిసరాల్లో అపరిశుభ్రత వల్ల దోమలు పెరుగుతున్నాయి,C (Girgaon-Marine Lines),SWM,Low,2,CivicAssist_HF
+203,सफाई विभाग Andheri East में डोर टू डोर कचरा कलेक्शन बंद कर चुका है 3 din से। कृपया जल्द कार्रवाई करें।,K/E (Andheri East),SWM,Medium,6,CivicAssist_HF
+204,"सफाई कर्मचारी Kurla-Vidyavihar मोहल्ले में 1 hafta से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। कृपया जल्द कार्रवाई करें।",L (Kurla-Vidyavihar),SWM,Medium,12,CivicAssist_HF
+205,"सफाई कर्मचारी Sion-Dharavi मोहल्ले में 20 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। कृपया जल्द कार्रवाई करें।",F/N (Sion-Dharavi),SWM,High,9,CivicAssist_HF
+206,"Respected Sir, Sewage line Dadar-Mahim mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Otherwise we will protest.",G/S (Dadar-Mahim),SWM,Critical,22,CivicAssist_HF
+207,"Garbage dump Sector 7 mohalle ke beech mein bana diya gaya hai, badbu aur bimari phail rahi hai. Bahut pareshaan hain hum log.",K/W (Andheri West-Juhu),SWM,Medium,1,CivicAssist_HF
+208,"Dear officer, सफाई विभाग Ward 12 में डोर टू डोर कचरा कलेक्शन बंद कर चुका है 15 din से। Sadar naman.",S (Bhandup-Mulund),SWM,High,13,CivicAssist_HF
+209,"Kachra Model Town colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai.",H/W (Bandra West),SWM,Low,4,CivicAssist_HF
+210,"Sir/Madam, Sewage line Wright Town mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Otherwise we will protest.",H/E (Bandra East),SWM,Low,5,CivicAssist_HF
+211,"कचरा गाड़ी Adhartal में नहीं आती है 1 mahine से, गली में गंदगी फैली है। Sadar naman.",L (Kurla-Vidyavihar),SWM,Critical,3,CivicAssist_HF
+212,"Sir/Madam, Sewage line Kotwali area mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai.",F/S (Wadala-Antop Hill),SWM,High,9,CivicAssist_HF
+213,"Respected Sir, Sewage line Borivali Central mein block ho gayi h, ghar ke andar gandi nali ka kachra bhar raha hai.",R/C (Borivali Central),SWM,Medium,1,CivicAssist_HF
+214,"Dear officer, नाली Model Town में जाम पड़ी है 3 days से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Please take urgent action.",P/N (Malad),SWM,Medium,1,CivicAssist_HF
+215,వీధిని శుభ్రం చేయడం లేదు. ప్లాస్టిక్ కవర్లు రోడ్డంతా ఉన్నాయి.,G/S (Dadar-Mahim),SWM,High,1,CivicAssist_HF
+216,"Sir/Madam, Street sweeping Sector 7 area mein band ho gayi hai two weeks se, dust aur kachra jama ho gaya hai. Sadar naman.",R/S (Kandivali),SWM,High,16,CivicAssist_HF
+217,బహిరంగ ప్రదేశంలో చెత్త చెల్లాచెదురుగా ఉంది,G/S (Dadar-Mahim),SWM,Low,13,CivicAssist_HF
+218,"Dear officer, गंदगी की वजह से Madan Mahal में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है।",R/N (Dahisar),SWM,Critical,7,CivicAssist_HF
+219,"Public toilet Adhartal ke paas bahut ganda hai, safai nahi hoti kai dino se. Bahut pareshaan hain hum log.",N (Ghatkopar),SWM,Critical,15,CivicAssist_HF
+220,"Sir/Madam, Garbage dump Model Town mohalle ke beech mein bana diya gaya hai, badbu aur bimari phail rahi hai. कृपया जल्द कार्रवाई करें।",L (Kurla-Vidyavihar),SWM,Medium,1,CivicAssist_HF
+221,"Dear officer, Street sweeping Madan Mahal area mein band ho gayi hai 1 mahine se, dust aur kachra jama ho gaya hai. Kripya jald samadhan karein.",G/N (Dharavi-Matunga),SWM,High,17,CivicAssist_HF
+222,"Dear officer, गली में कचरा जलाया जा रहा है Gwalior में, dhuye se saans lene mein takleef ho rahi hai. Thank you.",G/N (Dharavi-Matunga),SWM,Medium,1,CivicAssist_HF
+223,सफाई विभाग Madan Mahal में डोर टू डोर कचरा कलेक्शन बंद कर चुका है 5 din से। Sadar naman.,R/S (Kandivali),SWM,Medium,3,CivicAssist_HF
+224,ఖాళీ స్థలంలో చెత్త పడేస్తున్నారు. దోమలు కూడా బాగా పెరిగిపోయాయి.,H/E (Bandra East),SWM,Medium,4,CivicAssist_HF
+225,"Kachra Gwalior colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai. Bahut pareshaan hain hum log.",N (Ghatkopar),SWM,High,10,CivicAssist_HF
+226,"Namaste sir, Sewage line Civil Lines mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Bahut pareshaan hain hum log.",C (Girgaon-Marine Lines),SWM,Low,3,CivicAssist_HF
+227,"Dear officer, Garbage dump Wright Town mohalle ke beech mein bana diya gaya hai, badbu aur bimari phail rahi hai.",M/W (Chembur West),SWM,Low,6,CivicAssist_HF
+228,"Sir/Madam, Open drain Adhartal mein overflow ho raha hai, mosquito breeding ka khatra hai. कृपया जल्द कार्रवाई करें।",R/S (Kandivali),SWM,Medium,4,CivicAssist_HF
+229,"Kachra collection van Bandra West area mein bilkul nahi aati, ghar ghar se kachra sadak par phenkna padta hai. Please take urgent action.",H/W (Bandra West),SWM,Medium,26,CivicAssist_HF
+230,"Respected Sir, गली में कचरा जलाया जा रहा है Wright Town में, dhuye se saans lene mein takleef ho rahi hai. Sadar naman.",L (Kurla-Vidyavihar),SWM,Low,13,CivicAssist_HF
+231,"सफाई कर्मचारी Model Town मोहल्ले में 3 days से नहीं आया, शिकायत करने पर भी सुनवाई नहीं।",M/E (Govandi-Mankhurd),SWM,Low,2,CivicAssist_HF
+232,"Namaste sir, नाली Civil Lines में जाम पड़ी है 3 din से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई।",P/N (Malad),SWM,High,5,CivicAssist_HF
+233,"गली में कचरा जलाया जा रहा है Govandi-Mankhurd में, dhuye se saans lene mein takleef ho rahi hai. Otherwise we will protest.",M/E (Govandi-Mankhurd),SWM,High,3,CivicAssist_HF
+234,"गंदगी की वजह से Dharavi-Matunga में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है। Please take urgent action.",G/N (Dharavi-Matunga),SWM,Medium,2,CivicAssist_HF
+235,"Sir/Madam, Garbage dump Chembur West mohalle ke beech mein bana diya gaya h, badbu aur bimari phail rahi hai.",M/W (Chembur West),SWM,Medium,27,CivicAssist_HF
+236,"सफाई कर्मचारी Wright Town मोहल्ले में 3 days से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। कृपया जल्द कार्रवाई करें।",E (Byculla-Mazgaon),SWM,Medium,3,CivicAssist_HF
+237,"Dear officer, Public toilet Andheri East ke paas bahut ganda hai, safai nahi hoti kai dino se.",K/E (Andheri East),SWM,Medium,4,CivicAssist_HF
+238,"महोदय, सफाई विभाग Girgaon-Marine Lines में डोर टू डोर कचरा कलेक्शन बंद कर चुका है one week से। Sadar naman.",C (Girgaon-Marine Lines),SWM,Medium,7,CivicAssist_HF
+239,"Dear officer, Sewage line Shastri Colony mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Kripya jald samadhan karein.",R/S (Kandivali),SWM,Medium,1,CivicAssist_HF
+240,"Namaste sir, Garbage dump Madan Mahal mohalle ke beech mein bana diya gaya hai, badbu aur bimari phail rahi hai. Please take urgent action.",L (Kurla-Vidyavihar),SWM,High,5,CivicAssist_HF
+241,Public bins are overflowing near the local market,R/N (Dahisar),SWM,Medium,14,CivicAssist_HF
+242,"Kachra Andheri East colony ke khali plot mein daala ja raha h, badbu aur bimari ka khatra hai. Please take urgent action.",K/E (Andheri East),SWM,Low,10,CivicAssist_HF
+243,"नाली Raipur में जाम पड़ी है 1 mahine से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। कृपया जल्द कार्रवाई करें।",C (Girgaon-Marine Lines),SWM,Medium,11,CivicAssist_HF
+244,"Respected Sir, कचरा गाड़ी Madan Mahal में नहीं आती है 3 days से, गली में गंदगी फैली है। Thank you.",G/N (Dharavi-Matunga),SWM,Critical,1,CivicAssist_HF
+245,"कचरा गाड़ी Sion-Dharavi में नहीं आती है 15 din से, गली में गंदगी फैली है। Bahut pareshaan hain hum log.",F/N (Sion-Dharavi),SWM,High,2,CivicAssist_HF
+246,"Respected Sir, गंदगी की वजह से Borivali Central में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है। Sadar naman.",R/C (Borivali Central),SWM,Low,3,CivicAssist_HF
+247,"Namaste sir, सफाई विभाग Shastri Colony में डोर टू डोर कचरा कलेक्शन बंद कर चुका है 5 din से। Otherwise we will protest.",A (Colaba-Fort),SWM,Medium,3,CivicAssist_HF
+248,"Sir/Madam, सफाई कर्मचारी Napier Town मोहल्ले में 15 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Please take urgent action.",P/S (Goregaon),SWM,Critical,3,CivicAssist_HF
+249,మురుగు నీరు రోడ్డుపై ప్రవహిస్తోంది,D (Worli-Prabhadevi),SWM,Medium,7,CivicAssist_HF
+250,"Kachra Raipur colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai. Otherwise we will protest.",K/E (Andheri East),SWM,Medium,15,CivicAssist_HF
+251,"Sir/Madam, Kachra collection van Adhartal area mein bilkul nahi aati, ghar ghar se kachra sadak par phenkna padta hai. Bahut pareshaan hain hum log.",H/E (Bandra East),SWM,Medium,3,CivicAssist_HF
+252,"Dear officer, नाली Napier Town में जाम पड़ी है 5 din से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Kripya jald samadhan karein.",S (Bhandup-Mulund),SWM,High,10,CivicAssist_HF
+253,"Garbage dump Model Town mohalle ke beech mein bana diya gaya hai, badbu aur bimari phail rahi hai. Otherwise we will protest.",P/N (Malad),SWM,Medium,11,CivicAssist_HF
+254,"महोदय, कचरा गाड़ी Wright Town में नहीं आती है a month से, गली में गंदगी फैली है। Otherwise we will protest.",F/S (Wadala-Antop Hill),SWM,Medium,11,CivicAssist_HF
+255,"Kachra collection van Civil Lines area mein bilkul nhi aati, ghar ghar se kachra sadak par phenkna padta h. Otherwise we will protest.",G/S (Dadar-Mahim),SWM,Low,6,CivicAssist_HF
+256,"गली में कचरा जलाया जा रहा है Andheri West-Juhu में, dhuye se saans lene mein takleef ho rahi hai. Otherwise we will protest.",K/W (Andheri West-Juhu),SWM,Low,11,CivicAssist_HF
+257,"कचरा गाड़ी Civil Lines में नहीं आती है one week से, गली में गंदगी फैली है। Otherwise we will protest.",A (Colaba-Fort),SWM,Medium,1,CivicAssist_HF
+258,"महोदय, नाली Gwalior में जाम पड़ी है 5 din से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Otherwise we will protest.",D (Worli-Prabhadevi),SWM,Medium,5,CivicAssist_HF
+259,"Dear officer, Garbage dump Adhartal mohalle ke beech mein bana diya gaya hai, badbu aur bimari phail rahi hai. कृपया जल्द कार्रवाई करें।",M/E (Govandi-Mankhurd),SWM,High,9,CivicAssist_HF
+260,"Namaste sir, Public toilet Wadala-Antop Hill ke paas bahut ganda hai, safai nhi hoti kai dino se.",F/S (Wadala-Antop Hill),SWM,Low,4,CivicAssist_HF
+261,"सफाई कर्मचारी Raipur मोहल्ले में a month से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Otherwise we will protest.",A (Colaba-Fort),SWM,Medium,1,CivicAssist_HF
+262,"सफाई कर्मचारी Govandi-Mankhurd मोहल्ले में 20 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Otherwise we will protest.",M/E (Govandi-Mankhurd),SWM,Low,10,CivicAssist_HF
+263,"Namaste sir, सफाई विभाग Ward 12 में डोर टू डोर कचरा कलेक्शन बंद कर चुका है 10 din से। Otherwise we will protest.",P/S (Goregaon),SWM,High,4,CivicAssist_HF
+264,"Garbage dump Bhandup-Mulund mohalle ke beech mein bana diya gaya h, badbu aur bimari phail rahi hai. Bahut pareshaan hain hum log.",S (Bhandup-Mulund),SWM,Medium,9,CivicAssist_HF
+265,"महोदय, Garbage dump Girgaon-Marine Lines mohalle ke beech mein bana diya gaya h, badbu aur bimari phail rahi hai. कृपया जल्द कार्रवाई करें।",C (Girgaon-Marine Lines),SWM,Low,7,CivicAssist_HF
+266,"Dear officer, कचरा गाड़ी Borivali Central में नहीं आती है 1 mahine से, गली में गंदगी फैली है।",R/C (Borivali Central),SWM,Critical,4,CivicAssist_HF
+267,"Sir/Madam, कचरा गाड़ी Kandivali में नहीं आती है one week से, गली में गंदगी फैली है। कृपया जल्द कार्रवाई करें।",R/S (Kandivali),SWM,Medium,4,CivicAssist_HF
+268,మా వీధి మూలలో చెత్త కుప్ప అలాగే ఉంది. రోజులుగా ఎవరూ తీసుకెళ్లడం లేదు.,S (Bhandup-Mulund),SWM,Medium,19,CivicAssist_HF
+269,"कचरा गाड़ी Byculla-Mazgaon में नहीं आती है 3 din से, गली में गंदगी फैली है। कृपया जल्द कार्रवाई करें।",E (Byculla-Mazgaon),SWM,Medium,3,CivicAssist_HF
+270,"Respected Sir, नाली Kotwali area में जाम पड़ी है 2 hafte से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Kripya jald samadhan karein.",E (Byculla-Mazgaon),SWM,Medium,3,CivicAssist_HF
+271,सड़क पर जमा पानी से वाहन फिसल रहे हैं कृपया जल्द कार्रवाई करें।,E (Byculla-Mazgaon),Storm Water Drain,Medium,8,CivicAssist_HF
+272,కాలువ మూసుకుపోవడంతో వరద పరిస్థితి ఏర్పడింది,K/E (Andheri East),Storm Water Drain,Low,8,CivicAssist_HF
+273,Heavy rain has flooded our street,H/W (Bandra West),Storm Water Drain,Medium,10,CivicAssist_HF
+274,बारिश का पानी सड़क पर जमा हो गया है कृपया जल्द कार्रवाई करें।,G/N (Dharavi-Matunga),Storm Water Drain,Medium,6,CivicAssist_HF
+275,Rainwater is entering houses because the drainage system is blocked,L (Kurla-Vidyavihar),Storm Water Drain,Medium,7,CivicAssist_HF
+276,जलभराव के कारण सड़क से गुजरना मुश्किल है,M/W (Chembur West),Storm Water Drain,Medium,6,CivicAssist_HF
+277,The road near the hospital is submerged after rain.,N (Ghatkopar),Storm Water Drain,Low,31,CivicAssist_HF
+278,Heavy rain has flooded the road outside our homes.,M/E (Govandi-Mankhurd),Storm Water Drain,Medium,14,CivicAssist_HF
+279,వర్షపు నీళ్లు వెళ్లడానికి కాలువలు లేవు. ఇళ్ల ముందు నీళ్లు నిలిచిపోతున్నాయి.,G/S (Dadar-Mahim),Storm Water Drain,High,12,CivicAssist_HF
+280,నీటి పారుదల వ్యవస్థ పనిచేయడం లేదు,E (Byculla-Mazgaon),Storm Water Drain,Medium,5,CivicAssist_HF
+281,నీరు నిలవడంతో రోడ్డుపై వెళ్లడం కష్టంగా ఉంది,H/E (Bandra East),Storm Water Drain,Medium,16,CivicAssist_HF
+282,Floodwater entered homes after storm drains overflowed.,H/W (Bandra West),Storm Water Drain,Low,18,CivicAssist_HF
+283,बारिश का पानी दुकानों में घुस गया है,S (Bhandup-Mulund),Storm Water Drain,Medium,25,CivicAssist_HF
+284,The underpass is filled with rainwater.,D (Worli-Prabhadevi),Storm Water Drain,Medium,9,CivicAssist_HF
+285,बारिश का पानी सड़क पर जमा हो गया है,E (Byculla-Mazgaon),Storm Water Drain,Critical,3,CivicAssist_HF
+286,बारिश का पानी दुकानों में घुस गया है कृपया जल्द कार्रवाई करें।,H/E (Bandra East),Storm Water Drain,Medium,4,CivicAssist_HF
+287,Waterlogging has made the road impassable after rainfall,G/S (Dadar-Mahim),Storm Water Drain,High,15,CivicAssist_HF
+288,Waterlogging has blocked the residential street.,P/N (Malad),Storm Water Drain,Medium,4,CivicAssist_HF
+289,रिहायशी इलाके में पानी जमा है इस समस्या का समाधान किया जाए।,S (Bhandup-Mulund),Storm Water Drain,Low,11,CivicAssist_HF
+290,Our street floods whenever there is intense rainfall.,G/S (Dadar-Mahim),Storm Water Drain,High,18,CivicAssist_HF
+291,Rainwater has flooded the underpass.,G/N (Dharavi-Matunga),Storm Water Drain,Medium,15,CivicAssist_HF
+292,వర్షం తగ్గిపోయినా రెండు రోజులుగా రోడ్డుపై నీళ్లు అలాగే ఉన్నాయి.,P/N (Malad),Storm Water Drain,High,11,CivicAssist_HF
+293,The storm drain is overflowing during continuous rain,L (Kurla-Vidyavihar),Storm Water Drain,High,12,CivicAssist_HF
+294,बारिश में अंडरपास पानी से भर जाता है इस समस्या का समाधान किया जाए।,L (Kurla-Vidyavihar),Storm Water Drain,Medium,8,CivicAssist_HF
+295,The drainage system cannot handle heavy rainfall.,H/W (Bandra West),Storm Water Drain,Low,27,CivicAssist_HF
+296,వర్షపు నీరు రోడ్డుపై నిలిచిపోయింది,H/E (Bandra East),Storm Water Drain,High,3,CivicAssist_HF
+297,जलनिकासी व्यवस्था काम नहीं कर रही,M/W (Chembur West),Storm Water Drain,Low,14,CivicAssist_HF
+298,మురుగు నీరు ఇళ్లలోకి వస్తోంది,M/E (Govandi-Mankhurd),Storm Water Drain,Medium,12,CivicAssist_HF
+299,వర్షం పడినప్పుడల్లా కరెంట్ స్తంభాల దగ్గర నీళ్లు నిలుస్తున్నాయి. ప్రమాదం జరిగేలా ఉంది.,M/W (Chembur West),Storm Water Drain,Medium,13,CivicAssist_HF
+300,మా వీధిలో వర్షపు నీళ్లు నిలవకుండా కాలువలు శుభ్రం చేయించండి.,F/S (Wadala-Antop Hill),Storm Water Drain,Medium,10,CivicAssist_HF
+301,నివాస ప్రాంతంలో నీరు నిలిచిపోయింది,F/S (Wadala-Antop Hill),Storm Water Drain,Low,11,CivicAssist_HF
+302,వర్షపు నీరు దుకాణాల్లోకి చేరింది,M/W (Chembur West),Storm Water Drain,Medium,6,CivicAssist_HF
+303,Floodwater has entered shops in the market area.,S (Bhandup-Mulund),Storm Water Drain,Medium,12,CivicAssist_HF
+304,మా కాలనీలో నీళ్లు నిలిచిపోయి రోడ్డు కనిపించడం లేదు. బయటకు వెళ్లలేకపోతున్నాం.,P/N (Malad),Storm Water Drain,Medium,25,CivicAssist_HF
+305,గత వర్షానికి మా ఇంట్లోకి నీళ్లు వచ్చాయి. ఈసారి ముందుగానే చర్య తీసుకోండి.,S (Bhandup-Mulund),Storm Water Drain,Low,14,CivicAssist_HF
+306,కొంచెం వర్షం పడినా మా వీధి మొత్తం నీళ్లతో నిండిపోతోంది.,F/N (Sion-Dharavi),Storm Water Drain,Medium,10,CivicAssist_HF
+307,जलभराव के कारण सड़क से गुजरना मुश्किल है कृपया जल्द कार्रवाई करें।,R/S (Kandivali),Storm Water Drain,Medium,4,CivicAssist_HF
+308,Blocked stormwater drains are causing local flooding.,P/S (Goregaon),Storm Water Drain,Low,14,CivicAssist_HF
+309,మా బస్తీలో వరద నీళ్లు ఇళ్లలోకి వస్తున్నాయి. నీళ్లు బయటకు వెళ్లే ఏర్పాటు చేయండి.,F/S (Wadala-Antop Hill),Storm Water Drain,Medium,13,CivicAssist_HF
+310,వర్షం పడితే అండర్‌పాస్ నీటితో నిండిపోతోంది,C (Girgaon-Marine Lines),Storm Water Drain,Low,6,CivicAssist_HF
+311,नाली का पानी घरों में घुस रहा है इस समस्या का समाधान किया जाए।,F/N (Sion-Dharavi),Storm Water Drain,Low,32,CivicAssist_HF
+312,बारिश में अंडरपास पानी से भर जाता है,L (Kurla-Vidyavihar),Storm Water Drain,Medium,7,CivicAssist_HF
+313,"డ్రైనేజీ, వర్షపు నీటి కాలువలు కలిసిపోవడంతో మురుగు నీళ్లు రోడ్డుపైకి వస్తున్నాయి.",F/N (Sion-Dharavi),Storm Water Drain,Medium,7,CivicAssist_HF
+314,बारिश के बाद पानी कई दिनों तक नहीं निकलता,P/N (Malad),Storm Water Drain,Medium,6,CivicAssist_HF
+315,नाली का निकास बंद होने से बाढ़ जैसी स्थिति है कृपया जल्द कार्रवाई करें।,L (Kurla-Vidyavihar),Storm Water Drain,Medium,9,CivicAssist_HF
+316,Rainwater has entered several houses in our area,P/N (Malad),Storm Water Drain,Low,7,CivicAssist_HF
+317,Please clear blocked drains before the monsoon.,F/S (Wadala-Antop Hill),Storm Water Drain,Medium,5,CivicAssist_HF
+318,Floodwater is blocking the main road after heavy rain,P/N (Malad),Storm Water Drain,Medium,14,CivicAssist_HF
+319,రోడ్డుపై నీరు నిలవడంతో వాహనాలు జారుతున్నాయి,H/W (Bandra West),Storm Water Drain,Critical,8,CivicAssist_HF
+320,रिहायशी इलाके में पानी जमा है,K/W (Andheri West-Juhu),Storm Water Drain,Low,26,CivicAssist_HF
+321,नाली का पानी घरों में घुस रहा है,R/N (Dahisar),Storm Water Drain,Medium,10,CivicAssist_HF
+322,Heavy rainfall has caused flooding near the bus depot.,S (Bhandup-Mulund),Storm Water Drain,High,7,CivicAssist_HF
+323,बारिश के बाद पानी कई दिनों तक नहीं निकलता इस समस्या का समाधान किया जाए।,G/N (Dharavi-Matunga),Storm Water Drain,High,37,CivicAssist_HF
+324,The road near the bus stop is submerged.,D (Worli-Prabhadevi),Storm Water Drain,High,1,CivicAssist_HF
+325,The subway is flooded and pedestrians cannot cross.,G/S (Dadar-Mahim),Storm Water Drain,High,7,CivicAssist_HF
+326,Rainwater is flooding the school entrance.,M/W (Chembur West),Storm Water Drain,High,19,CivicAssist_HF
+327,వర్షం తర్వాత నీరు కొన్ని రోజులైనా తగ్గడం లేదు,R/N (Dahisar),Storm Water Drain,Low,14,CivicAssist_HF
+328,Floodwater has made the main junction impassable.,K/W (Andheri West-Juhu),Storm Water Drain,High,11,CivicAssist_HF
+329,Waterlogging has covered the main road after heavy rain.,R/S (Kandivali),Storm Water Drain,Low,15,CivicAssist_HF
+330,सड़क पर जमा पानी से वाहन फिसल रहे हैं,P/S (Goregaon),Storm Water Drain,Medium,4,CivicAssist_HF
+331,Storm drains overflow whenever it rains heavily.,L (Kurla-Vidyavihar),Storm Water Drain,Medium,43,CivicAssist_HF
+332,వర్షం వస్తే అండర్‌పాస్‌లో నీళ్లు నిండిపోతున్నాయి. వాహనాలు వెళ్లలేకపోతున్నాయి.,G/N (Dharavi-Matunga),Storm Water Drain,Low,29,CivicAssist_HF
+333,जलनिकासी व्यवस्था काम नहीं कर रही इस समस्या का समाधान किया जाए।,R/C (Borivali Central),Storm Water Drain,Critical,3,CivicAssist_HF
+334,नाली का निकास बंद होने से बाढ़ जैसी स्थिति है,P/N (Malad),Storm Water Drain,Low,18,CivicAssist_HF
+335,"Sir/Madam, बिजली का खंभा टूट कर सड़क पर गिरा है Dharavi-Matunga में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं।",G/N (Dharavi-Matunga),Electric,Low,11,CivicAssist_HF
+336,"High voltage ki wajah se Andheri West-Juhu mein kai gharo ke appliance jal gaye, compensation chahiye. Kripya jald samadhan karein.",K/W (Andheri West-Juhu),Electric,Critical,30,CivicAssist_HF
+337,"Respected Sir, बिजली का बिल 3000 रुपए गलत आया है Dharavi-Matunga पते पर, इसे ठीक करवाएं। Kripya jald samadhan karein.",G/N (Dharavi-Matunga),Electric,Low,17,CivicAssist_HF
+338,"महोदय, Transformer blast ho gaya Mandvi-Masjid mein, area mein bijli nahi hai 5 din se, jaldi replace karwaye. Thank you.",B (Mandvi-Masjid),Electric,Critical,4,CivicAssist_HF
+339,మా కాలనీలో రోజూ కరెంట్ పోతోంది. చిన్న వర్షం వచ్చినా గంటల తరబడి రావడం లేదు.,B (Mandvi-Masjid),Electric,Medium,3,CivicAssist_HF
+340,మా వీధి చివర లైట్ లేక చీకటిగా ఉంది. అక్కడ చిన్న చిన్న దొంగతనాలు జరుగుతున్నాయి.,A (Colaba-Fort),Electric,High,4,CivicAssist_HF
+341,"महोदय, Streetlights Gwalior mein 3 days se band hai, raat ko andhera rehta hai bijli na hone se.",K/W (Andheri West-Juhu),Electric,Medium,14,CivicAssist_HF
+342,The streetlamp at the junction has not worked for weeks.,F/N (Sion-Dharavi),Electric,Critical,3,CivicAssist_HF
+343,खराब लाइट के कारण रात में दुर्घटना का डर है,A (Colaba-Fort),Electric,High,8,CivicAssist_HF
+344,"Respected Sir, High voltage ki wajah se Worli-Prabhadevi mein kai gharo ke appliance jal gaye, compensation chahiye.",D (Worli-Prabhadevi),Electric,Low,9,CivicAssist_HF
+345,"महोदय, Electricity wire loose latak rahi hai Adhartal mein, accident ka khatra hai, turant thik karwaye. Otherwise we will protest.",K/E (Andheri East),Electric,Critical,2,CivicAssist_HF
+346,"बिजली विभाग Ghatkopar में a month से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है।",N (Ghatkopar),Electric,Low,26,CivicAssist_HF
+347,చాలా గంటలుగా విద్యుత్ లేదు,F/S (Wadala-Antop Hill),Electric,High,9,CivicAssist_HF
+348,नई सड़क पर स्ट्रीट लाइट नहीं लगाई गई इस समस्या का समाधान किया जाए।,N (Ghatkopar),Electric,Medium,15,CivicAssist_HF
+349,"Sir/Madam, बिजली का खंभा टूट कर सड़क पर गिरा है Ghatkopar में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Bahut pareshaan hain hum log.",N (Ghatkopar),Electric,Low,8,CivicAssist_HF
+350,"नया बिजली कनेक्शन Civil Lines में 5 din से पेंडिंग है, आवेदन के बावजूद बिजली विभाग जवाब नहीं दे रहा। Please take urgent action.",A (Colaba-Fort),Electric,Medium,6,CivicAssist_HF
+351,पार्क के पास अंधेरा रहता है कृपया जल्द कार्रवाई करें।,S (Bhandup-Mulund),Electric,Low,4,CivicAssist_HF
+352,"High voltage ki wajah se Ward 12 mein kai gharo ke appliance jal gaye, compensation chahiye. Thank you.",M/E (Govandi-Mankhurd),Electric,High,5,CivicAssist_HF
+353,"Sir/Madam, बिजली विभाग Bhandup-Mulund में 20 din से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Kripya jald samadhan karein.",S (Bhandup-Mulund),Electric,High,4,CivicAssist_HF
+354,ట్రాన్స్‌ఫార్మర్ నుంచి వింత శబ్దం వస్తోంది,P/N (Malad),Electric,Medium,7,CivicAssist_HF
+355,"Electricity wire loose latak rahi hai Adhartal mein, accident ka khatra hai, turant thik karwaye.",M/W (Chembur West),Electric,Medium,3,CivicAssist_HF
+356,"Namaste sir, Power cut every day in Sector 7 for hours, complaint filed 20 din ago no action. कृपया जल्द कार्रवाई करें।",S (Bhandup-Mulund),Electric,Medium,8,CivicAssist_HF
+357,"Dear officer, Transformer blast ho gaya Gandhi Nagar mein, area mein bijli nahi hai 20 din se, jaldi replace karwaye. Sadar naman.",K/E (Andheri East),Electric,Medium,6,CivicAssist_HF
+358,"महोदय, बिजली का बिल 10000 रुपए गलत आया है Colaba-Fort पते पर, इसे ठीक करवाएं। Sadar naman.",A (Colaba-Fort),Electric,High,3,CivicAssist_HF
+359,खराब लाइट के कारण रात में दुर्घटना का डर है कृपया जल्द कार्रवाई करें।,M/W (Chembur West),Electric,Low,9,CivicAssist_HF
+360,The road near the park has no working streetlights.,P/N (Malad),Electric,Medium,6,CivicAssist_HF
+361,"महोदय, Power cut every day in Girgaon-Marine Lines for hours, complaint filed 5 din ago no action.",C (Girgaon-Marine Lines),Electric,Critical,1,CivicAssist_HF
+362,"Namaste sir, नया बिजली कनेक्शन Madan Mahal में 10 din से पेंडिंग है, आवेदन के बावजूद बिजली विभाग जवाब नहीं दे रहा।",K/W (Andheri West-Juhu),Electric,Low,9,CivicAssist_HF
+363,Our street becomes completely dark after sunset,H/W (Bandra West),Electric,Medium,8,CivicAssist_HF
+364,"महोदय, बिजली विभाग Ward 12 में one week से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है।",P/N (Malad),Electric,Medium,11,CivicAssist_HF
+365,"बिजली विभाग Girgaon-Marine Lines में one week से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Otherwise we will protest.",C (Girgaon-Marine Lines),Electric,High,10,CivicAssist_HF
+366,"बिजली का बिल 1000 रुपए गलत आया है Ranchi पते पर, इसे ठीक करवाएं।",K/E (Andheri East),Electric,Medium,12,CivicAssist_HF
+367,"Streetlights Mandvi-Masjid mein 3 din se band h, raat ko andhera rehta hai bijli na hone se. Otherwise we will protest.",B (Mandvi-Masjid),Electric,Medium,13,CivicAssist_HF
+368,"महोदय, Power cut every day in Andheri West-Juhu for hours, complaint filed 3 days ago no action. कृपया जल्द कार्रवाई करें।",K/W (Andheri West-Juhu),Electric,High,13,CivicAssist_HF
+369,"Namaste sir, Streetlights Ward 12 mein 5 din se band hai, raat ko andhera rehta hai bijli na hone se. Kripya jald samadhan karein.",K/E (Andheri East),Electric,Medium,1,CivicAssist_HF
+370,"महोदय, बिजली का खंभा टूट कर सड़क पर गिरा है Shastri Colony में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Kripya jald samadhan karein.",K/E (Andheri East),Electric,Medium,8,CivicAssist_HF
+371,మా కాలనీలో సగం వీధి దీపాలు మాత్రమే వెలుగుతున్నాయి.,P/N (Malad),Electric,Low,9,CivicAssist_HF
+372,లైట్ స్తంభం వంగిపోయింది. పడిపోతుందేమోనని భయంగా ఉంది.,C (Girgaon-Marine Lines),Electric,Low,2,CivicAssist_HF
+373,Streetlight is not working at night,B (Mandvi-Masjid),Electric,Medium,11,CivicAssist_HF
+374,"Dear officer, बिजली का बिल 500 रुपए गलत आया है Shastri Colony पते पर, इसे ठीक करवाएं। Kripya jald samadhan karein.",R/S (Kandivali),Electric,Low,17,CivicAssist_HF
+375,"महोदय, Electricity wire loose latak rahi h Govandi-Mankhurd mein, accident ka khatra hai, turant thik karwaye. Thank you.",M/E (Govandi-Mankhurd),Electric,Medium,22,CivicAssist_HF
+376,"Transformer blast ho gaya Ward 12 mein, area mein bijli nahi hai 1 mahine se, jldi replace karwaye. Bahut pareshaan hain hum log.",R/N (Dahisar),Electric,Low,10,CivicAssist_HF
+377,"बिजली का बिल 2000 रुपए गलत आया है Napier Town पते पर, इसे ठीक करवाएं। Sadar naman.",S (Bhandup-Mulund),Electric,Low,12,CivicAssist_HF
+378,"Dear officer, बिजली विभाग Andheri West-Juhu में 15 din से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Please take urgent action.",K/W (Andheri West-Juhu),Electric,Low,35,CivicAssist_HF
+379,"बिजली का खंभा टूट कर सड़क पर गिरा है Andheri West-Juhu में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Bahut pareshaan hain hum log.",K/W (Andheri West-Juhu),Electric,Medium,18,CivicAssist_HF
+380,Please repair the light near the bus stop.,S (Bhandup-Mulund),Electric,Medium,6,CivicAssist_HF
+381,"High voltage ki wajah se Napier Town mein kai gharo ke appliance jal gaye, compensation chahiye. Thank you.",H/W (Bandra West),Electric,Medium,6,CivicAssist_HF
+382,The pedestrian lane is dark due to damaged streetlights.,G/N (Dharavi-Matunga),Electric,High,2,CivicAssist_HF
+383,"बिजली का खंभा टूट कर सड़क पर गिरा है Sion-Dharavi में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Sadar naman.",F/N (Sion-Dharavi),Electric,Low,6,CivicAssist_HF
+384,The streetlight outside our building is not working.,L (Kurla-Vidyavihar),Electric,Low,25,CivicAssist_HF
+385,"महोदय, नया बिजली कनेक्शन Ward 12 में 20 din से पेंडिंग है, आवेदन के बावजूद बिजली विभाग जवाब नहीं दे रहा। Thank you.",K/W (Andheri West-Juhu),Electric,Low,14,CivicAssist_HF
+386,"बिजली का खंभा टूट कर सड़क पर गिरा है Wright Town में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Otherwise we will protest.",L (Kurla-Vidyavihar),Electric,Low,26,CivicAssist_HF
+387,"Electricity wire loose latak rahi hai Andheri East mein, accident ka khatra hai, turant thik karwaye. Please take urgent action.",K/E (Andheri East),Electric,High,2,CivicAssist_HF
+388,"बिजली का बिल 500 रुपए गलत आया है Sector 7 पते पर, इसे ठीक करवाएं।",S (Bhandup-Mulund),Electric,Critical,8,CivicAssist_HF
+389,"Dear officer, Transformer blast ho gaya Wadala-Antop Hill mein, area mein bijli nahi hai 3 din se, jaldi replace karwaye. Please take urgent action.",F/S (Wadala-Antop Hill),Electric,Low,13,CivicAssist_HF
+390,Several streetlights are not working near the park,M/W (Chembur West),Electric,Low,6,CivicAssist_HF
+391,स्ट्रीट लाइट दिन में जलती रहती है कृपया जल्द कार्रवाई करें।,A (Colaba-Fort),Electric,Medium,4,CivicAssist_HF
+392,వీధి లైట్ పగటిపూట కూడా ఆన్‌లోనే ఉంటోంది. రాత్రికి మాత్రం ఆఫ్ అవుతోంది.,A (Colaba-Fort),Electric,Medium,11,CivicAssist_HF
+393,"Respected Sir, Electricity wire loose latak rahi h Shastri Colony mein, accident ka khatra hai, turant thik karwaye.",S (Bhandup-Mulund),Electric,Low,13,CivicAssist_HF
+394,"Respected Sir, Transformer blast ho gaya Madan Mahal mein, area mein bijli nahi hai 5 din se, jaldi replace karwaye.",F/N (Sion-Dharavi),Electric,High,7,CivicAssist_HF
+395,"Respected Sir, Streetlights Kotwali area mein 1 mahine se band hai, raat ko andhera rehta hai bijli na hone se.",P/S (Goregaon),Electric,Critical,9,CivicAssist_HF
+396,"बिजली का खंभा टूट कर सड़क पर गिरा है Ranchi में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Kripya jald samadhan karein.",R/N (Dahisar),Electric,Medium,18,CivicAssist_HF
+397,"Power cut every day in Wright Town for hours, complain filed 20 din ago no action. Thank you.",F/S (Wadala-Antop Hill),Electric,High,3,CivicAssist_HF
+398,"Dear officer, Electricity wire loose latak rahi hai Model Town mein, accident ka khatra hai, turant thik karwaye. Sadar naman.",E (Byculla-Mazgaon),Electric,Low,14,CivicAssist_HF
+399,"Transformer blast ho gaya Ward 12 mein, area mein bijli nahi hai a month se, jaldi replace karwaye. Kripya jald samadhan karein.",D (Worli-Prabhadevi),Electric,Low,7,CivicAssist_HF
+400,మా వీధిలో కరెంట్ వైర్లు కిందకు వేలాడుతున్నాయి. ఎప్పుడైనా ప్రమాదం జరిగేలా ఉంది.,B (Mandvi-Masjid),Electric,High,5,CivicAssist_HF
+401,విద్యుత్ తీగలు రోడ్డుపైకి వేలాడుతున్నాయి,F/S (Wadala-Antop Hill),Electric,Medium,5,CivicAssist_HF
+402,"Sir/Madam, Transformer blast ho gaya Adhartal mein, area mein bijli nahi hai 3 din se, jaldi replace karwaye. Sadar naman.",F/S (Wadala-Antop Hill),Electric,High,38,CivicAssist_HF
+403,"बिजली का खंभा टूट कर सड़क पर गिरा है Dharavi-Matunga में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Otherwise we will protest.",G/N (Dharavi-Matunga),Electric,Medium,4,CivicAssist_HF
+404,"महोदय, Transformer blast ho gaya Dadar-Mahim mein, area mein bijli nahi hai 20 din se, jaldi replace karwaye.",G/S (Dadar-Mahim),Electric,Low,20,CivicAssist_HF
+405,"नया बिजली कनेक्शन Wadala-Antop Hill में 5 din से पेंडिंग है, आवेदन के बावजूद बिजली विभाग जवाब नहीं दे रहा। Bahut pareshaan hain hum log.",F/S (Wadala-Antop Hill),Electric,High,7,CivicAssist_HF
+406,"Transformer blast ho gaya Byculla-Mazgaon mein, area mein bijli nahi hai 1 mahine se, jaldi replace karwaye. Bahut pareshaan hain hum log.",E (Byculla-Mazgaon),Electric,Critical,9,CivicAssist_HF
+407,వీధి దీపాన్ని చాలా రోజులుగా బాగు చేయలేదు,K/W (Andheri West-Juhu),Electric,High,5,CivicAssist_HF
+408,"Sir/Madam, Streetlights Worli-Prabhadevi mein 1 hafta se band hai, raat ko andhera rehta hai bijli na hone se. Bahut pareshaan hain hum log.",D (Worli-Prabhadevi),Electric,Low,11,CivicAssist_HF
+409,"Power cut every day in Madan Mahal for hours, complaint filed 2 hafte ago no action.",H/E (Bandra East),Electric,Low,19,CivicAssist_HF
+410,"Namaste sir, Electricity wire loose latak rahi hai Gandhi Nagar mein, accident ka khatra hai, turant thik karwaye. Kripya jald samadhan karein.",K/E (Andheri East),Electric,High,11,CivicAssist_HF
+411,A streetlight flickers continuously near the market.,N (Ghatkopar),Electric,Medium,30,CivicAssist_HF
+412,"Namaste sir, Electricity wire loose latak rahi hai Bandra West mein, accident ka khatra hai, turant thik karwaye. Please take urgent action.",H/W (Bandra West),Electric,Low,31,CivicAssist_HF
+413,"Respected Sir, बिजली विभाग Colaba-Fort में 1 hafta से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Bahut pareshaan hain hum log.",A (Colaba-Fort),Electric,High,3,CivicAssist_HF
+414,"Respected Sir, Power cut every day in Ward 12 for hours, complaint filed a month ago no action.",R/S (Kandivali),Electric,Medium,4,CivicAssist_HF
+415,"नया बिजली कनेक्शन Ranchi में 1 hafta से पेंडिंग है, आवेदन के बावजूद बिजली विभाग जवाब नहीं दे रहा। Sadar naman.",C (Girgaon-Marine Lines),Electric,Medium,6,CivicAssist_HF
+416,"Power cut every day in Wright Town for hours, complaint filed one week ago no action. Thank you.",M/E (Govandi-Mankhurd),Electric,Medium,7,CivicAssist_HF
+417,स्ट्रीट लाइट दिन में जलती रहती है,K/E (Andheri East),Electric,High,11,CivicAssist_HF
+418,"बिजली का बिल 10000 रुपए गलत आया है Worli-Prabhadevi पते पर, इसे ठीक करवाएं। कृपया जल्द कार्रवाई करें।",D (Worli-Prabhadevi),Electric,Low,13,CivicAssist_HF
+419,खंभे की लाइट टूट गई है इस समस्या का समाधान किया जाए।,N (Ghatkopar),Electric,Low,18,CivicAssist_HF
+420,"Respected Sir, Transformer blast ho gaya Kotwali area mein, area mein bijli nahi hai 3 days se, jaldi replace karwaye. Please take urgent action.",F/S (Wadala-Antop Hill),Electric,Medium,7,CivicAssist_HF
+421,"Respected Sir, Electricity wire loose latak rahi h Malad mein, accident ka khatra hai, turant thik karwaye.",P/N (Malad),Electric,Medium,9,CivicAssist_HF
+422,"महोदय, नया बिजली कनेक्शन Kotwali area में one week से पेंडिंग है, आवेदन के बावजूद बिजली विभाग जवाब नहीं दे रहा। कृपया जल्द कार्रवाई करें।",L (Kurla-Vidyavihar),Electric,Medium,7,CivicAssist_HF
+423,"Sir/Madam, Power cut every day in Ward 12 for hours, complaint filed two weeks ago no action. Please take urgent action.",M/E (Govandi-Mankhurd),Electric,Critical,4,CivicAssist_HF
+424,"Namaste sir, Electricity wire loose latak rahi hai Ghatkopar mein, accident ka khatra hai, turant thik karwaye. Thank you.",N (Ghatkopar),Electric,Medium,9,CivicAssist_HF
+425,"Dear officer, Electricity wire loose latak rahi hai Kotwali area mein, accident ka khatra hai, turant thik karwaye.",K/E (Andheri East),Electric,Low,20,CivicAssist_HF
+426,स्ट्रीट लाइट कई दिनों से ठीक नहीं की गई इस समस्या का समाधान किया जाए।,E (Byculla-Mazgaon),Electric,Medium,11,CivicAssist_HF
+427,"Power cut every day in Wright Town for hours, complaint filed 3 days ago no action. Please take urgent action.",G/N (Dharavi-Matunga),Electric,Low,21,CivicAssist_HF
+428,पार्क के पास अंधेरा रहता है,P/S (Goregaon),Electric,High,3,CivicAssist_HF
+429,"Sir/Madam, Electricity wire loose latak rahi hai Adhartal mein, accident ka khatra hai, turant thik karwaye. Otherwise we will protest.",M/E (Govandi-Mankhurd),Electric,Medium,8,CivicAssist_HF
+430,మా ప్రాంతంలో తరచూ విద్యుత్ సరఫరా నిలిచిపోతోంది,M/E (Govandi-Mankhurd),Electric,Medium,6,CivicAssist_HF
+431,"Dear officer, नया बिजली कनेक्शन Madan Mahal में 3 din से पेंडिंग है, आवेदन के बावजूद बिजली विभाग जवाब नहीं दे रहा। Please take urgent action.",C (Girgaon-Marine Lines),Electric,Low,21,CivicAssist_HF
