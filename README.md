@@ -105,7 +105,6 @@ bhashacivic/
 ├── data/
 │   ├── seed_complaints.csv   # Prepared 431-row seed dataset
 │   ├── eval_dataset.csv      # Evaluation dataset
-│   └── raw/                  # Source CSVs used to prepare the seed (local)
 ├── frontend/
 │   ├── src/
 │   │   ├── api/              # Frontend API client

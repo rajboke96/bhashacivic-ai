@@ -4,7 +4,7 @@
 | :--- | :--- | :---: | :---: |
 | **Zero-Shot Department Routing** | Top-1 Accuracy | **92.34%** (398/431) | 38.75% (167/431) |
 | **Multi-Dept Routing (`Primary + CC`)** | Hit Rate (`Recall@2`) | **97.68%** (421/431) | N/A |
-| **Cross-Lingual Deduplication** | Precision / Recall | **100.0% / 100.0%** (0.8948 vs 0.6575) | 0.0% across scripts |
+| **Cross-Lingual Deduplication** | Precision / Recall | **100.0% / 100.0%** (0.8948 vs 0.6574) | 0.0% across scripts |
 | **Cross-Lingual Retrieval** | Recall@1 / Recall@3 | **100.0% / 100.0%** | 0.0% across scripts |
 
 ## Cross-Lingual Retrieval Queries & Outputs
